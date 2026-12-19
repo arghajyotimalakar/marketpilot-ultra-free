@@ -1,10 +1,10 @@
 {
-  "generated_at_ist": "2026-12-18T22:11:09+05:30",
-  "market_date_ist": "2026-12-18",
+  "generated_at_ist": "2026-12-19T12:03:25+05:30",
+  "market_date_ist": "2026-12-19",
   "source": "Yahoo Finance unofficial feed; may be delayed, rate-limited or unavailable",
   "universe_source": "https://archives.nseindia.com/content/equities/EQUITY_L.csv",
   "directory_count": 2658,
-  "run_symbol_count": 125,
+  "run_symbol_count": 33,
   "symbols_with_record": 2607,
   "quote_freshness_note": "Daily candle bar may be partial during market hours; no guaranteed 1-minute or live update.",
   "indices": {
@@ -14,40 +14,88 @@
       "last_price_bar": "2026-12-18 00:00:00"
     },
     "^GSPC": {
-      "close": 7301.79,
-      "daily_change_pct": 1.4617,
+      "close": 7301.3301,
+      "daily_change_pct": 1.4553,
       "last_price_bar": "2026-12-18 00:00:00"
     },
     "BZ=F": {
-      "close": 87.89,
-      "daily_change_pct": -1.9741,
+      "close": 90.02,
+      "daily_change_pct": 0.4015,
       "last_price_bar": "2026-12-18 00:00:00"
     },
     "GC=F": {
-      "close": 3665.8999,
-      "daily_change_pct": -1.8396,
+      "close": 3677.8999,
+      "daily_change_pct": -1.5182,
       "last_price_bar": "2026-12-18 00:00:00"
     },
     "SI=F": {
-      "close": 42.88,
-      "daily_change_pct": -1.0203,
+      "close": 42.746,
+      "daily_change_pct": -1.3296,
       "last_price_bar": "2026-12-18 00:00:00"
     },
     "INR=X": {
-      "close": 92.295,
-      "daily_change_pct": 0.2169,
-      "last_price_bar": "2026-12-18 00:00:00"
+      "close": 92.31,
+      "daily_change_pct": 0.0161,
+      "last_price_bar": "2026-12-19 00:00:00"
     }
   },
   "summary": {
-    "fresh_green": 64,
-    "fresh_red": 57,
-    "fresh_flat_or_unavailable": 4,
-    "uptrend_count": 45,
+    "fresh_green": 13,
+    "fresh_red": 18,
+    "fresh_flat_or_unavailable": 2,
+    "uptrend_count": 10,
     "next_session_scenario": "Mixed breadth: look for confirmation rather than a directional bet.",
     "warning": "Scenario derived from available daily returns, not trained news prediction."
   },
   "news": [
+    {
+      "title": "Bitcoin sell-offs attract more buyers than sellers. Should investors view this as a buying opportunity?",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-sell-offs-attract-more-buyers-than-sellers-should-investors-view-this-as-a-buying-opportunity/slideshow/136869194.cms",
+      "published": "Sat, 19 Dec 2026 10:27:13 +0530",
+      "source": "Economic Times Markets"
+    },
+    {
+      "title": "Stocks to buy in 2027: ICICI Direct lists top 10 stock picks with up to 28% upside potential",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-icici-direct-lists-top-10-stock-picks-with-up-to-28-upside-potential/slideshow/136868991.cms",
+      "published": "Sat, 19 Dec 2026 10:07:26 +0530",
+      "source": "Economic Times Markets"
+    },
+    {
+      "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
+      "published": "Sat, 19 Dec 2026 09:49:31 +0530",
+      "source": "Economic Times Markets"
+    },
+    {
+      "title": "European shares gain as investors digest ECB rate decision",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-as-investors-digest-ecb-rate-decision/articleshow/136868506.cms",
+      "published": "Sat, 19 Dec 2026 09:48:43 +0530",
+      "source": "Economic Times Markets"
+    },
+    {
+      "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
+      "published": "Sat, 19 Dec 2026 09:43:14 +0530",
+      "source": "Economic Times Markets"
+    },
+    {
+      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms",
+      "published": "Sat, 19 Dec 2026 09:39:38 +0530",
+      "source": "Economic Times Markets"
+    },
+    {
+      "title": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms",
+      "published": "Sat, 19 Dec 2026 09:12:49 +0530",
+      "source": "Economic Times Markets"
+    },
+    {
+      "title": "US stocks rise for third day but Micron stalls chip rally",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
+      "published": "Sat, 19 Dec 2026 02:47:41 +0530",
+      "source": "Economic Times Markets"
+    },
     {
       "title": "Aditya Birla Real Estate partners with Shipra Group to build Rs 5,300 cr housing project in Noida",
       "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/aditya-birla-real-estate-partners-with-shipra-group-to-build-rs-5300-cr-housing-project-in-noida/articleshow/136856268.cms",
@@ -67,7 +115,7 @@
       "source": "Economic Times Markets"
     },
     {
-      "title": "Dow Jones Live Updates: US stocks edge higher after Wall Street's blockbuster rally; S&amp;P 500 eyes weekly gains",
+      "title": "Dow Jones Highlights: US stocks extend rally for third day as Micron drags on chipmakers",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-micron-amd-chip-ai-triple-witching-options-expiry-china-export-brent-crude-oil-prices-december-18-2026/liveblog/136853552.cms",
       "published": "Fri, 18 Dec 2026 18:39:10 +0530",
       "source": "Economic Times Markets"
@@ -241,52 +289,106 @@
       "source": "Economic Times Markets"
     },
     {
-      "title": "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-keeps-main-interest-rate-at-4-after-a-sharp-retreat-in-energy-prices/articleshow/136821212.cms",
-      "published": "Thu, 17 Dec 2026 17:47:53 +0530",
-      "source": "Economic Times Markets"
+      "title": "Gold, silver prices buy range - Gold near  ₹1.23 lk/10g, silver at  ₹1.4 lk/kg; MOSL's Navneet Damani sets key levels",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-prices-buy-range-gold-near-rs-1-23-lk-10g-silver-at-rs-1-4-lk-kg-mosls-navneet-damani-sets-key-levels-11797659031127.html",
+      "published": "Sat, 19 Dec 2026 11:53:15 +0530",
+      "source": "Mint Markets"
     },
     {
-      "title": "Accenture reports $19.44 billion quarterly revenue, beats estimates on consulting demand",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/accenture-reports-19-44-billion-quarterly-revenue-beats-estimates-on-consulting-demand/articleshow/136820568.cms",
-      "published": "Thu, 17 Dec 2026 17:36:34 +0530",
-      "source": "Economic Times Markets"
+      "title": "Top 3 stocks to buy under  ₹200: Central Bank of India, NOCIL, CESC by Mehul Kothari of Anand Rathi | Target, stop-loss",
+      "url": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-under-rs-200-central-bank-of-india-nocil-cesc-by-mehul-kothari-of-anand-rathi-target-stoploss-11797656032434.html",
+      "published": "Sat, 19 Dec 2026 11:45:51 +0530",
+      "source": "Mint Markets"
     },
     {
-      "title": "NSE among 5 stocks that hit 52-week highs and rallied up to 27% in a month",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-27-in-a-month/slideshow/136819912.cms",
-      "published": "Thu, 17 Dec 2026 17:03:08 +0530",
-      "source": "Economic Times Markets"
+      "title": "Vedanta Aluminium shares down 33% in 2026: Can FTSE inclusion trigger $320 million buying for Anil Agarwal-led stock?",
+      "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-down-33-in-2026-can-ftse-inclusion-trigger-320-million-buying-for-anil-agarwal-led-stock-11797655039190.html",
+      "published": "Sat, 19 Dec 2026 10:33:28 +0530",
+      "source": "Mint Markets"
     },
     {
-      "title": "Bitcoin and memecoins among 5 asset categories investors choose as their first investment. Check details",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/bitcoin-and-memecoins-among-5-asset-categories-investors-choose-as-their-first-investment-check-details/slideshow/136819696.cms",
-      "published": "Thu, 17 Dec 2026 16:56:08 +0530",
-      "source": "Economic Times Markets"
+      "title": "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
+      "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html",
+      "published": "Sat, 19 Dec 2026 09:33:15 +0530",
+      "source": "Mint Markets"
     },
     {
-      "title": "Rupee edges down, volatility expectations dampen",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-edges-down-volatility-expectations-dampen/articleshow/136819057.cms",
-      "published": "Thu, 17 Dec 2026 16:40:59 +0530",
-      "source": "Economic Times Markets"
+      "title": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
+      "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html",
+      "published": "Sat, 19 Dec 2026 09:19:09 +0530",
+      "source": "Mint Markets"
     },
     {
-      "title": "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
-      "published": "Thu, 17 Dec 2026 12:07:09 +0530",
-      "source": "Economic Times Markets"
+      "title": "Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan",
+      "url": "https://www.livemint.com/market/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan-11797648796041.html",
+      "published": "Sat, 19 Dec 2026 08:23:15 +0530",
+      "source": "Mint Markets"
     },
     {
-      "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
-      "published": "Thu, 17 Dec 2026 11:17:44 +0530",
-      "source": "Economic Times Markets"
+      "title": "Anthropic shares jump 12%, market cap tops $2 trillion ahead of Nasdaq 100 inclusion: Why analysts see more upside ahead",
+      "url": "https://www.livemint.com/market/stock-market-news/anthropic-shares-jump-12-market-cap-tops-2-trillion-ahead-of-nasdaq-100-inclusion-why-analysts-see-more-upside-ahead-11797643464565.html",
+      "published": "Sat, 19 Dec 2026 07:13:14 +0530",
+      "source": "Mint Markets"
     },
     {
-      "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
-      "published": "Thu, 17 Dec 2026 11:15:17 +0530",
-      "source": "Economic Times Markets"
+      "title": "InCred Holdings vs Poonawalla Fincorp: which NBFC stock is better?",
+      "url": "https://www.livemint.com/market/stock-market-news/incred-holdings-vs-poonawalla-fincorp-incred-holdings-ipo-nbfc-stock-11797593929380.html",
+      "published": "Sat, 19 Dec 2026 07:00:42 +0530",
+      "source": "Mint Markets"
+    },
+    {
+      "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+      "url": "https://www.livemint.com/market/wall-street-regulator-scraps-equities-trade-through-rule-11797638701533.html",
+      "published": "Sat, 19 Dec 2026 05:35:00 +0530",
+      "source": "Mint Markets"
+    },
+    {
+      "title": "CLO Mixes Private Credit, Syndicated Debt in First for US Market",
+      "url": "https://www.livemint.com/market/clo-mixes-private-credit-syndicated-debt-in-first-for-us-market-11797624715400.html",
+      "published": "Sat, 19 Dec 2026 01:41:55 +0530",
+      "source": "Mint Markets"
+    },
+    {
+      "title": "Wall St rises as megacaps, financials offset Micron warning impact",
+      "url": "https://www.livemint.com/market/wall-st-rises-as-megacaps-financials-offset-micron-warning-impact-11797622250549.html",
+      "published": "Sat, 19 Dec 2026 01:00:50 +0530",
+      "source": "Mint Markets"
+    },
+    {
+      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+      "url": "https://www.livemint.com/market/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary-11797621747403.html",
+      "published": "Sat, 19 Dec 2026 00:52:26 +0530",
+      "source": "Mint Markets"
+    },
+    {
+      "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4%",
+      "url": "https://www.livemint.com/market/popular-treasuries-trade-targets-10-year-yields-falling-below-4-11797621189583.html",
+      "published": "Sat, 19 Dec 2026 00:43:09 +0530",
+      "source": "Mint Markets"
+    },
+    {
+      "title": "Russia says trading curbs will limit impact of US banks share sales",
+      "url": "https://www.livemint.com/market/russia-says-trading-curbs-will-limit-impact-of-us-banks-share-sales-11797619401327.html",
+      "published": "Sat, 19 Dec 2026 00:13:20 +0530",
+      "source": "Mint Markets"
+    },
+    {
+      "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+      "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
+      "published": "Fri, 18 Dec 2026 23:17:33 +0530",
+      "source": "Mint Markets"
+    },
+    {
+      "title": "This small-cap cable stock falls 29% in six months; Motilal Oswal sees 41% upside — Do you own it? Check target price",
+      "url": "https://www.livemint.com/market/stock-market-news/this-smallcap-cable-stock-falls-29-in-six-months-motilal-oswal-sees-41-upside-do-you-own-it-check-target-price-11797613813746.html",
+      "published": "Fri, 18 Dec 2026 22:42:58 +0530",
+      "source": "Mint Markets"
+    },
+    {
+      "title": "L&amp;T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Should you buy? Target price",
+      "url": "https://www.livemint.com/market/stock-market-news/lt-finance-stock-up-247-in-5-yrs-icici-securities-sees-39-upside-in-this-nbfc-stock-should-you-buy-target-pri-11797612694716.html",
+      "published": "Fri, 18 Dec 2026 22:25:55 +0530",
+      "source": "Mint Markets"
     },
     {
       "title": "Nifty prediction for Monday, December 21: Experts see pullback towards 26,000; Lupin, L&amp;T top stocks to buy",
@@ -307,7 +409,7 @@
       "source": "Mint Markets"
     },
     {
-      "title": "Beyond regular dividends: Nestle, ABB, TCS among 5 firms that announced special payouts in 2026 - Who paid the highest?",
+      "title": "Beyond regular dividends: Nestle, ABB, TCS among 6 firms that announced special payouts in 2026 - Who paid the highest?",
       "url": "https://www.livemint.com/market/stock-market-news/beyond-regular-dividends-nestle-abb-tcs-among-5-firms-that-announced-special-payouts-in-2026-who-paid-the-highest-11797600831760.html",
       "published": "Fri, 18 Dec 2026 19:46:27 +0530",
       "source": "Mint Markets"
@@ -365,111 +467,17 @@
       "url": "https://www.livemint.com/market/ipo/upcoming-psu-ipos-in-2027-secl-nlc-renewables-and-iifcl-check-tentative-timeline-issue-size-dividend-policy-other-11797587960968.html",
       "published": "Fri, 18 Dec 2026 16:09:27 +0530",
       "source": "Mint Markets"
-    },
-    {
-      "title": "Indian Hotels, Lemon Tree, Ventive: Why Motilal Oswal is bullish on hospitality stocks, sees up to 33% upside",
-      "url": "https://www.livemint.com/market/stock-market-news/indian-hotels-lemon-tree-ventive-why-motilal-oswal-is-bullish-on-hospitality-stocks-sees-up-to-33-upside-11797588737838.html",
-      "published": "Fri, 18 Dec 2026 15:53:24 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "Smallcap stock with large order book:  ₹1,400 crore US order; YTD gains top 100%; do you own?",
-      "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-with-large-order-book-1-400-crore-us-order-ytd-gains-top-100-do-you-own-11797584867811.html",
-      "published": "Fri, 18 Dec 2026 15:49:08 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "Radhakishan Damani portfolio stock VST Industries share price lost 1/4th investor wealth in 2026 | How others performed?",
-      "url": "https://www.livemint.com/market/stock-market-news/radhakishan-damani-portfolio-stock-vst-industries-share-price-lost-1-4th-investor-wealth-in-2026-how-others-performed-11797580405185.html",
-      "published": "Fri, 18 Dec 2026 14:47:40 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "Radhakishan Damani-owned stock gets bearish call; brokerage sees shift in consumer habits as threat | Avenue Supermarts",
-      "url": "https://www.livemint.com/market/stock-market-news/radhakishan-damani-owned-stock-gets-bearish-call-bnp-paribas-sees-shift-in-consumer-habits-threat-avenue-supermarts-11797584193771.html",
-      "published": "Fri, 18 Dec 2026 14:35:40 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "122% returns in 2026 so far but Motilal Oswal sees 17% more gains in this defence stock - Should you buy? Target price",
-      "url": "https://www.livemint.com/market/stock-market-news/122-returns-in-2026-so-far-but-motilal-oswal-sees-17-more-gains-in-this-defence-stock-should-you-buy-target-price-11797582306951.html",
-      "published": "Fri, 18 Dec 2026 14:27:13 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "OYO shares hit 20% upper circuit on listing day, surges 24% from IPO price; Should you buy, book profits or hold?",
-      "url": "https://www.livemint.com/market/stock-market-news/oyo-shares-hit-20-upper-circuit-on-listing-day-surges-24-from-ipo-price-should-you-buy-book-profits-or-hold-11797583039044.html",
-      "published": "Fri, 18 Dec 2026 14:25:23 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target",
-      "url": "https://www.livemint.com/market/stock-market-news/nse-vs-bse-which-exchange-stock-to-buy-after-sharp-rally-brokerage-upgrades-and-fee-changes-experts-decode-target-11797580673602.html",
-      "published": "Fri, 18 Dec 2026 14:22:28 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "₹0.43 to  ₹110.28: Bonus shares, dividend-bound multibagger penny stock turns  ₹1 lakh into  ₹2.56 crore in 5 years",
-      "url": "https://www.livemint.com/market/stock-market-news/rs-0-43-to-rs-110-28-bonus-shares-dividend-bound-multibagger-penny-stock-turns-rs-1-lakh-into-rs-2-56-crore-in-5-years-11797579565675.html",
-      "published": "Fri, 18 Dec 2026 14:06:54 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "BPCL’s portfolio diversification bet on Andhra refinery relies on execution excellence",
-      "url": "https://www.livemint.com/market/mark-to-market/bpcl-share-price-bpcl-andhra-refinery-project-oil-and-gas-stocks-india-11797578935800.html",
-      "published": "Fri, 18 Dec 2026 13:52:28 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "287% return in 3 yrs: Multibagger jewellery stock to invest in subsidiary after  ₹1000 cr QIP fundraise. Do you own it?",
-      "url": "https://www.livemint.com/market/stock-market-news/287-return-in-3-yrs-multibagger-jewellery-stock-to-invest-in-subsidiary-after-rs-1000-cr-qip-fundraise-do-you-own-it-11797580659310.html",
-      "published": "Fri, 18 Dec 2026 13:34:22 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice",
-      "url": "https://www.livemint.com/market/stock-market-news/psu-bank-stocks-rally-on-proposed-fdi-limit-hike-to-49-percent-bank-of-india-pnb-sbi-gain-up-to-4-buy-sell-hold-advice-11797578731535.html",
-      "published": "Fri, 18 Dec 2026 13:27:52 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "Piramal Finance bond: Get 9.15% fixed return every year; check maturity date, minimum investment, credit rating",
-      "url": "https://www.livemint.com/market/piramal-finance-bond-get-9-15-fixed-return-every-year-check-maturity-date-minimum-investment-credit-rating-11797578430164.html",
-      "published": "Fri, 18 Dec 2026 13:17:49 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "BSE stock surges after hiking transaction fee on options",
-      "url": "https://www.livemint.com/market/bse-stock-surges-transaction-fee-hike-options-11797574982232.html",
-      "published": "Fri, 18 Dec 2026 13:08:17 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "CreditAccess’ collection efficiency put to test as stress builds in Maharashtra",
-      "url": "https://www.livemint.com/market/stock-market-news/creditaccess-share-price-creditaccess-earnings-microfinance-loans-india-11797574471741.html",
-      "published": "Fri, 18 Dec 2026 13:05:01 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "Stocks to buy: IHCL, ITC Hotels, Leela and Chalet - Nomura turns bullish on 4 hotel stocks, raises targets. Do you own?",
-      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-ihcl-itc-hotels-leela-and-chalet-nomura-turns-bullish-on-4-hotel-stocks-raises-targets-do-you-own-11797578349325.html",
-      "published": "Fri, 18 Dec 2026 13:01:19 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "Multibagger small-cap stock hits 52-week high, quadruples investor wealth in 8 months; up 144% in 2026 | Check target",
-      "url": "https://www.livemint.com/market/stock-market-news/multibagger-small-cap-stock-hits-52-week-high-quadruples-investor-wealth-in-8-months-up-144-in-2026-check-target-11797575025151.html",
-      "published": "Fri, 18 Dec 2026 12:48:52 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "IPO Listings Today: OYO vs Atomberg Technologies; Check gains, discount, share price band | buy, sell or hold?",
-      "url": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-oyo-vs-atomberg-technologies-check-gains-discount-share-price-band-buy-sell-or-hold-11797574757305.html",
-      "published": "Fri, 18 Dec 2026 12:11:14 +0530",
-      "source": "Mint Markets"
     }
   ],
   "matched_news": {
+    "VAML": [
+      {
+        "title": "Vedanta Aluminium shares down 33% in 2026: Can FTSE inclusion trigger $320 million buying for Anil Agarwal-led stock?",
+        "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-down-33-in-2026-can-ftse-inclusion-trigger-320-million-buying-for-anil-agarwal-led-stock-11797655039190.html",
+        "published": "Sat, 19 Dec 2026 10:33:28 +0530",
+        "source": "Mint Markets"
+      }
+    ],
     "WAAREEENER": [
       {
         "title": "Why is Waaree Energies share price falling today? Solar stock crashes 8.36%, hits 52-week low after PM Surya Ghar update",
@@ -498,12 +506,6 @@
         "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html",
         "published": "Fri, 18 Dec 2026 18:16:02 +0530",
         "source": "Mint Markets"
-      },
-      {
-        "title": "₹0.43 to  ₹110.28: Bonus shares, dividend-bound multibagger penny stock turns  ₹1 lakh into  ₹2.56 crore in 5 years",
-        "url": "https://www.livemint.com/market/stock-market-news/rs-0-43-to-rs-110-28-bonus-shares-dividend-bound-multibagger-penny-stock-turns-rs-1-lakh-into-rs-2-56-crore-in-5-years-11797579565675.html",
-        "published": "Fri, 18 Dec 2026 14:06:54 +0530",
-        "source": "Mint Markets"
       }
     ],
     "HAL": [
@@ -512,12 +514,6 @@
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/brokerage-houses-anand-rathi-centrum-others-bullish-on-shalimar-paints/articleshow/136826842.cms",
         "published": "Thu, 17 Dec 2026 21:08:11 +0530",
         "source": "Economic Times Markets"
-      },
-      {
-        "title": "Stocks to buy: IHCL, ITC Hotels, Leela and Chalet - Nomura turns bullish on 4 hotel stocks, raises targets. Do you own?",
-        "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-ihcl-itc-hotels-leela-and-chalet-nomura-turns-bullish-on-4-hotel-stocks-raises-targets-do-you-own-11797578349325.html",
-        "published": "Fri, 18 Dec 2026 13:01:19 +0530",
-        "source": "Mint Markets"
       }
     ],
     "ORIENTELEC": [
@@ -525,6 +521,20 @@
         "title": "Atomberg vs Havells vs Orient Electric: Can new-age fan maker beat legacy players on D-Street after stellar IPO listing?",
         "url": "https://www.livemint.com/market/stock-market-news/atomberg-vs-havells-vs-orient-electric-can-new-age-fan-maker-beat-legacy-players-on-d-street-after-stellar-ipo-listing-11797595499328.html",
         "published": "Fri, 18 Dec 2026 18:48:15 +0530",
+        "source": "Mint Markets"
+      }
+    ],
+    "M&M": [
+      {
+        "title": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
+        "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html",
+        "published": "Sat, 19 Dec 2026 09:19:09 +0530",
+        "source": "Mint Markets"
+      },
+      {
+        "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+        "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
+        "published": "Fri, 18 Dec 2026 23:17:33 +0530",
         "source": "Mint Markets"
       }
     ],
@@ -544,30 +554,38 @@
     ],
     "TCS": [
       {
-        "title": "Beyond regular dividends: Nestle, ABB, TCS among 5 firms that announced special payouts in 2026 - Who paid the highest?",
+        "title": "Beyond regular dividends: Nestle, ABB, TCS among 6 firms that announced special payouts in 2026 - Who paid the highest?",
         "url": "https://www.livemint.com/market/stock-market-news/beyond-regular-dividends-nestle-abb-tcs-among-5-firms-that-announced-special-payouts-in-2026-who-paid-the-highest-11797600831760.html",
         "published": "Fri, 18 Dec 2026 19:46:27 +0530",
         "source": "Mint Markets"
       }
     ],
+    "TECHM": [
+      {
+        "title": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
+        "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html",
+        "published": "Sat, 19 Dec 2026 09:19:09 +0530",
+        "source": "Mint Markets"
+      },
+      {
+        "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+        "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
+        "published": "Fri, 18 Dec 2026 23:17:33 +0530",
+        "source": "Mint Markets"
+      }
+    ],
     "ITC": [
+      {
+        "title": "Bitcoin sell-offs attract more buyers than sellers. Should investors view this as a buying opportunity?",
+        "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-sell-offs-attract-more-buyers-than-sellers-should-investors-view-this-as-a-buying-opportunity/slideshow/136869194.cms",
+        "published": "Sat, 19 Dec 2026 10:27:13 +0530",
+        "source": "Economic Times Markets"
+      },
       {
         "title": "ITC among 4 stocks closed above VWAP. Do you own any?",
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/itc-among-4-stocks-closed-above-vwap-do-you-own-any/slideshow/136839461.cms",
         "published": "Fri, 18 Dec 2026 09:41:01 +0530",
         "source": "Economic Times Markets"
-      },
-      {
-        "title": "Bitcoin and memecoins among 5 asset categories investors choose as their first investment. Check details",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/bitcoin-and-memecoins-among-5-asset-categories-investors-choose-as-their-first-investment-check-details/slideshow/136819696.cms",
-        "published": "Thu, 17 Dec 2026 16:56:08 +0530",
-        "source": "Economic Times Markets"
-      },
-      {
-        "title": "Stocks to buy: IHCL, ITC Hotels, Leela and Chalet - Nomura turns bullish on 4 hotel stocks, raises targets. Do you own?",
-        "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-ihcl-itc-hotels-leela-and-chalet-nomura-turns-bullish-on-4-hotel-stocks-raises-targets-do-you-own-11797578349325.html",
-        "published": "Fri, 18 Dec 2026 13:01:19 +0530",
-        "source": "Mint Markets"
       }
     ],
     "BSE": [
@@ -576,21 +594,21 @@
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-overhauls-transaction-and-mps-charges-from-january-2027-all-you-need-to-know/slideshow/136846101.cms",
         "published": "Fri, 18 Dec 2026 14:20:14 +0530",
         "source": "Economic Times Markets"
-      },
-      {
-        "title": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target",
-        "url": "https://www.livemint.com/market/stock-market-news/nse-vs-bse-which-exchange-stock-to-buy-after-sharp-rally-brokerage-upgrades-and-fee-changes-experts-decode-target-11797580673602.html",
-        "published": "Fri, 18 Dec 2026 14:22:28 +0530",
-        "source": "Mint Markets"
-      },
-      {
-        "title": "BSE stock surges after hiking transaction fee on options",
-        "url": "https://www.livemint.com/market/bse-stock-surges-transaction-fee-hike-options-11797574982232.html",
-        "published": "Fri, 18 Dec 2026 13:08:17 +0530",
-        "source": "Mint Markets"
       }
     ],
     "ICICIBANK": [
+      {
+        "title": "Stocks to buy in 2027: ICICI Direct lists top 10 stock picks with up to 28% upside potential",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-icici-direct-lists-top-10-stock-picks-with-up-to-28-upside-potential/slideshow/136868991.cms",
+        "published": "Sat, 19 Dec 2026 10:07:26 +0530",
+        "source": "Economic Times Markets"
+      },
+      {
+        "title": "L&amp;T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Should you buy? Target price",
+        "url": "https://www.livemint.com/market/stock-market-news/lt-finance-stock-up-247-in-5-yrs-icici-securities-sees-39-upside-in-this-nbfc-stock-should-you-buy-target-pri-11797612694716.html",
+        "published": "Fri, 18 Dec 2026 22:25:55 +0530",
+        "source": "Mint Markets"
+      },
       {
         "title": "Sensex prediction: 1,00,000 by 2027? Top stocks to buy; ICICI Direct sees earnings recovery driving next leg of rally",
         "url": "https://www.livemint.com/market/stock-market-news/sensex-prediction-1-00-000-by-2027-top-stocks-to-buy-icici-direct-sees-earnings-recovery-driving-next-leg-of-rally-11797589951031.html",
@@ -598,19 +616,19 @@
         "source": "Mint Markets"
       }
     ],
-    "HCLTECH": [
+    "KOTAKBANK": [
       {
-        "title": "IPO Listings Today: OYO vs Atomberg Technologies; Check gains, discount, share price band | buy, sell or hold?",
-        "url": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-oyo-vs-atomberg-technologies-check-gains-discount-share-price-band-buy-sell-or-hold-11797574757305.html",
-        "published": "Fri, 18 Dec 2026 12:11:14 +0530",
+        "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+        "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
+        "published": "Fri, 18 Dec 2026 23:17:33 +0530",
         "source": "Mint Markets"
       }
     ],
-    "PNB": [
+    "BEL": [
       {
-        "title": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice",
-        "url": "https://www.livemint.com/market/stock-market-news/psu-bank-stocks-rally-on-proposed-fdi-limit-hike-to-49-percent-bank-of-india-pnb-sbi-gain-up-to-4-buy-sell-hold-advice-11797578731535.html",
-        "published": "Fri, 18 Dec 2026 13:27:52 +0530",
+        "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4%",
+        "url": "https://www.livemint.com/market/popular-treasuries-trade-targets-10-year-yields-falling-below-4-11797621189583.html",
+        "published": "Sat, 19 Dec 2026 00:43:09 +0530",
         "source": "Mint Markets"
       }
     ],
@@ -628,25 +646,25 @@
         "source": "Economic Times Markets"
       },
       {
-        "title": "Accenture reports $19.44 billion quarterly revenue, beats estimates on consulting demand",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/accenture-reports-19-44-billion-quarterly-revenue-beats-estimates-on-consulting-demand/articleshow/136820568.cms",
-        "published": "Thu, 17 Dec 2026 17:36:34 +0530",
-        "source": "Economic Times Markets"
+        "title": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
+        "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html",
+        "published": "Sat, 19 Dec 2026 09:19:09 +0530",
+        "source": "Mint Markets"
       }
     ],
-    "PIRAMALFIN": [
+    "VEDL": [
       {
-        "title": "Piramal Finance bond: Get 9.15% fixed return every year; check maturity date, minimum investment, credit rating",
-        "url": "https://www.livemint.com/market/piramal-finance-bond-get-9-15-fixed-return-every-year-check-maturity-date-minimum-investment-credit-rating-11797578430164.html",
-        "published": "Fri, 18 Dec 2026 13:17:49 +0530",
+        "title": "Vedanta Aluminium shares down 33% in 2026: Can FTSE inclusion trigger $320 million buying for Anil Agarwal-led stock?",
+        "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-down-33-in-2026-can-ftse-inclusion-trigger-320-million-buying-for-anil-agarwal-led-stock-11797655039190.html",
+        "published": "Sat, 19 Dec 2026 10:33:28 +0530",
         "source": "Mint Markets"
       }
     ],
     "BANKINDIA": [
       {
-        "title": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice",
-        "url": "https://www.livemint.com/market/stock-market-news/psu-bank-stocks-rally-on-proposed-fdi-limit-hike-to-49-percent-bank-of-india-pnb-sbi-gain-up-to-4-buy-sell-hold-advice-11797578731535.html",
-        "published": "Fri, 18 Dec 2026 13:27:52 +0530",
+        "title": "Top 3 stocks to buy under  ₹200: Central Bank of India, NOCIL, CESC by Mehul Kothari of Anand Rathi | Target, stop-loss",
+        "url": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-under-rs-200-central-bank-of-india-nocil-cesc-by-mehul-kothari-of-anand-rathi-target-stoploss-11797656032434.html",
+        "published": "Sat, 19 Dec 2026 11:45:51 +0530",
         "source": "Mint Markets"
       }
     ],
@@ -658,31 +676,33 @@
         "source": "Economic Times Markets"
       }
     ],
-    "PCJEWELLER": [
-      {
-        "title": "287% return in 3 yrs: Multibagger jewellery stock to invest in subsidiary after  ₹1000 cr QIP fundraise. Do you own it?",
-        "url": "https://www.livemint.com/market/stock-market-news/287-return-in-3-yrs-multibagger-jewellery-stock-to-invest-in-subsidiary-after-rs-1000-cr-qip-fundraise-do-you-own-it-11797580659310.html",
-        "published": "Fri, 18 Dec 2026 13:34:22 +0530",
-        "source": "Mint Markets"
-      }
-    ],
     "INDHOTEL": [
       {
         "title": "Indian stock market: Sensex, Nifty snap 2-week winning streak as crude prices rise; can 2026 returns turn positive?",
         "url": "https://www.livemint.com/market/stock-market-news/indian-stock-market-sensex-nifty-snap-2-week-winning-streak-as-crude-prices-rise-can-2026-returns-turn-positive-11797601340414.html",
         "published": "Fri, 18 Dec 2026 20:03:09 +0530",
         "source": "Mint Markets"
-      },
+      }
+    ],
+    "BOSCHLTD": [
       {
-        "title": "Indian Hotels, Lemon Tree, Ventive: Why Motilal Oswal is bullish on hospitality stocks, sees up to 33% upside",
-        "url": "https://www.livemint.com/market/stock-market-news/indian-hotels-lemon-tree-ventive-why-motilal-oswal-is-bullish-on-hospitality-stocks-sees-up-to-33-upside-11797588737838.html",
-        "published": "Fri, 18 Dec 2026 15:53:24 +0530",
+        "title": "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
+        "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html",
+        "published": "Sat, 19 Dec 2026 09:33:15 +0530",
+        "source": "Mint Markets"
+      }
+    ],
+    "VEDPOWER": [
+      {
+        "title": "Vedanta Aluminium shares down 33% in 2026: Can FTSE inclusion trigger $320 million buying for Anil Agarwal-led stock?",
+        "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-down-33-in-2026-can-ftse-inclusion-trigger-320-million-buying-for-anil-agarwal-led-stock-11797655039190.html",
+        "published": "Sat, 19 Dec 2026 10:33:28 +0530",
         "source": "Mint Markets"
       }
     ],
     "ABB": [
       {
-        "title": "Beyond regular dividends: Nestle, ABB, TCS among 5 firms that announced special payouts in 2026 - Who paid the highest?",
+        "title": "Beyond regular dividends: Nestle, ABB, TCS among 6 firms that announced special payouts in 2026 - Who paid the highest?",
         "url": "https://www.livemint.com/market/stock-market-news/beyond-regular-dividends-nestle-abb-tcs-among-5-firms-that-announced-special-payouts-in-2026-who-paid-the-highest-11797600831760.html",
         "published": "Fri, 18 Dec 2026 19:46:27 +0530",
         "source": "Mint Markets"
@@ -694,11 +714,23 @@
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms",
         "published": "Fri, 18 Dec 2026 19:56:55 +0530",
         "source": "Economic Times Markets"
+      },
+      {
+        "title": "Wall St rises as megacaps, financials offset Micron warning impact",
+        "url": "https://www.livemint.com/market/wall-st-rises-as-megacaps-financials-offset-micron-warning-impact-11797622250549.html",
+        "published": "Sat, 19 Dec 2026 01:00:50 +0530",
+        "source": "Mint Markets"
       }
     ],
     "NESTLEIND": [
       {
-        "title": "Beyond regular dividends: Nestle, ABB, TCS among 5 firms that announced special payouts in 2026 - Who paid the highest?",
+        "title": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
+        "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html",
+        "published": "Sat, 19 Dec 2026 09:19:09 +0530",
+        "source": "Mint Markets"
+      },
+      {
+        "title": "Beyond regular dividends: Nestle, ABB, TCS among 6 firms that announced special payouts in 2026 - Who paid the highest?",
         "url": "https://www.livemint.com/market/stock-market-news/beyond-regular-dividends-nestle-abb-tcs-among-5-firms-that-announced-special-payouts-in-2026-who-paid-the-highest-11797600831760.html",
         "published": "Fri, 18 Dec 2026 19:46:27 +0530",
         "source": "Mint Markets"
@@ -720,22 +752,6 @@
         "source": "Mint Markets"
       }
     ],
-    "KPITTECH": [
-      {
-        "title": "IPO Listings Today: OYO vs Atomberg Technologies; Check gains, discount, share price band | buy, sell or hold?",
-        "url": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-oyo-vs-atomberg-technologies-check-gains-discount-share-price-band-buy-sell-or-hold-11797574757305.html",
-        "published": "Fri, 18 Dec 2026 12:11:14 +0530",
-        "source": "Mint Markets"
-      }
-    ],
-    "MAHABANK": [
-      {
-        "title": "CreditAccess’ collection efficiency put to test as stress builds in Maharashtra",
-        "url": "https://www.livemint.com/market/stock-market-news/creditaccess-share-price-creditaccess-earnings-microfinance-loans-india-11797574471741.html",
-        "published": "Fri, 18 Dec 2026 13:05:01 +0530",
-        "source": "Mint Markets"
-      }
-    ],
     "OLAELEC": [
       {
         "title": "Atomberg vs Havells vs Orient Electric: Can new-age fan maker beat legacy players on D-Street after stellar IPO listing?",
@@ -750,6 +766,14 @@
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/apl-apollo-tubes-among-5-stocks-flashing-white-marubozu-signal/slideshow/136839153.cms",
         "published": "Fri, 18 Dec 2026 09:39:34 +0530",
         "source": "Economic Times Markets"
+      }
+    ],
+    "VOGL": [
+      {
+        "title": "Vedanta Aluminium shares down 33% in 2026: Can FTSE inclusion trigger $320 million buying for Anil Agarwal-led stock?",
+        "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-down-33-in-2026-can-ftse-inclusion-trigger-320-million-buying-for-anil-agarwal-led-stock-11797655039190.html",
+        "published": "Sat, 19 Dec 2026 10:33:28 +0530",
+        "source": "Mint Markets"
       }
     ],
     "ACE": [
@@ -772,42 +796,12 @@
         "source": "Mint Markets"
       }
     ],
-    "ITCHOTELS": [
-      {
-        "title": "Indian Hotels, Lemon Tree, Ventive: Why Motilal Oswal is bullish on hospitality stocks, sees up to 33% upside",
-        "url": "https://www.livemint.com/market/stock-market-news/indian-hotels-lemon-tree-ventive-why-motilal-oswal-is-bullish-on-hospitality-stocks-sees-up-to-33-upside-11797588737838.html",
-        "published": "Fri, 18 Dec 2026 15:53:24 +0530",
-        "source": "Mint Markets"
-      },
-      {
-        "title": "Stocks to buy: IHCL, ITC Hotels, Leela and Chalet - Nomura turns bullish on 4 hotel stocks, raises targets. Do you own?",
-        "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-ihcl-itc-hotels-leela-and-chalet-nomura-turns-bullish-on-4-hotel-stocks-raises-targets-do-you-own-11797578349325.html",
-        "published": "Fri, 18 Dec 2026 13:01:19 +0530",
-        "source": "Mint Markets"
-      }
-    ],
     "SHALPAINTS": [
       {
         "title": "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/brokerage-houses-anand-rathi-centrum-others-bullish-on-shalimar-paints/articleshow/136826842.cms",
         "published": "Thu, 17 Dec 2026 21:08:11 +0530",
         "source": "Economic Times Markets"
-      }
-    ],
-    "TATACONSUM": [
-      {
-        "title": "Radhakishan Damani-owned stock gets bearish call; brokerage sees shift in consumer habits as threat | Avenue Supermarts",
-        "url": "https://www.livemint.com/market/stock-market-news/radhakishan-damani-owned-stock-gets-bearish-call-bnp-paribas-sees-shift-in-consumer-habits-threat-avenue-supermarts-11797584193771.html",
-        "published": "Fri, 18 Dec 2026 14:35:40 +0530",
-        "source": "Mint Markets"
-      }
-    ],
-    "BPCL": [
-      {
-        "title": "BPCL’s portfolio diversification bet on Andhra refinery relies on execution excellence",
-        "url": "https://www.livemint.com/market/mark-to-market/bpcl-share-price-bpcl-andhra-refinery-project-oil-and-gas-stocks-india-11797578935800.html",
-        "published": "Fri, 18 Dec 2026 13:52:28 +0530",
-        "source": "Mint Markets"
       }
     ],
     "URBANCO": [
@@ -820,25 +814,9 @@
     ],
     "LTF": [
       {
-        "title": "Piramal Finance bond: Get 9.15% fixed return every year; check maturity date, minimum investment, credit rating",
-        "url": "https://www.livemint.com/market/piramal-finance-bond-get-9-15-fixed-return-every-year-check-maturity-date-minimum-investment-credit-rating-11797578430164.html",
-        "published": "Fri, 18 Dec 2026 13:17:49 +0530",
-        "source": "Mint Markets"
-      }
-    ],
-    "KFINTECH": [
-      {
-        "title": "IPO Listings Today: OYO vs Atomberg Technologies; Check gains, discount, share price band | buy, sell or hold?",
-        "url": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-oyo-vs-atomberg-technologies-check-gains-discount-share-price-band-buy-sell-or-hold-11797574757305.html",
-        "published": "Fri, 18 Dec 2026 12:11:14 +0530",
-        "source": "Mint Markets"
-      }
-    ],
-    "SHRIPISTON": [
-      {
-        "title": "IPO Listings Today: OYO vs Atomberg Technologies; Check gains, discount, share price band | buy, sell or hold?",
-        "url": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-oyo-vs-atomberg-technologies-check-gains-discount-share-price-band-buy-sell-or-hold-11797574757305.html",
-        "published": "Fri, 18 Dec 2026 12:11:14 +0530",
+        "title": "L&amp;T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Should you buy? Target price",
+        "url": "https://www.livemint.com/market/stock-market-news/lt-finance-stock-up-247-in-5-yrs-icici-securities-sees-39-upside-in-this-nbfc-stock-should-you-buy-target-pri-11797612694716.html",
+        "published": "Fri, 18 Dec 2026 22:25:55 +0530",
         "source": "Mint Markets"
       }
     ],
@@ -856,19 +834,19 @@
         "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms",
         "published": "Thu, 17 Dec 2026 21:18:47 +0530",
         "source": "Economic Times Markets"
+      },
+      {
+        "title": "Top 3 stocks to buy under  ₹200: Central Bank of India, NOCIL, CESC by Mehul Kothari of Anand Rathi | Target, stop-loss",
+        "url": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-under-rs-200-central-bank-of-india-nocil-cesc-by-mehul-kothari-of-anand-rathi-target-stoploss-11797656032434.html",
+        "published": "Sat, 19 Dec 2026 11:45:51 +0530",
+        "source": "Mint Markets"
       }
     ],
     "MOTILALOFS": [
       {
-        "title": "Indian Hotels, Lemon Tree, Ventive: Why Motilal Oswal is bullish on hospitality stocks, sees up to 33% upside",
-        "url": "https://www.livemint.com/market/stock-market-news/indian-hotels-lemon-tree-ventive-why-motilal-oswal-is-bullish-on-hospitality-stocks-sees-up-to-33-upside-11797588737838.html",
-        "published": "Fri, 18 Dec 2026 15:53:24 +0530",
-        "source": "Mint Markets"
-      },
-      {
-        "title": "122% returns in 2026 so far but Motilal Oswal sees 17% more gains in this defence stock - Should you buy? Target price",
-        "url": "https://www.livemint.com/market/stock-market-news/122-returns-in-2026-so-far-but-motilal-oswal-sees-17-more-gains-in-this-defence-stock-should-you-buy-target-price-11797582306951.html",
-        "published": "Fri, 18 Dec 2026 14:27:13 +0530",
+        "title": "This small-cap cable stock falls 29% in six months; Motilal Oswal sees 41% upside — Do you own it? Check target price",
+        "url": "https://www.livemint.com/market/stock-market-news/this-smallcap-cable-stock-falls-29-in-six-months-motilal-oswal-sees-41-upside-do-you-own-it-check-target-price-11797613813746.html",
+        "published": "Fri, 18 Dec 2026 22:42:58 +0530",
         "source": "Mint Markets"
       }
     ],
@@ -880,17 +858,15 @@
         "source": "Economic Times Markets"
       },
       {
-        "title": "Piramal Finance bond: Get 9.15% fixed return every year; check maturity date, minimum investment, credit rating",
-        "url": "https://www.livemint.com/market/piramal-finance-bond-get-9-15-fixed-return-every-year-check-maturity-date-minimum-investment-credit-rating-11797578430164.html",
-        "published": "Fri, 18 Dec 2026 13:17:49 +0530",
+        "title": "Wall St rises as megacaps, financials offset Micron warning impact",
+        "url": "https://www.livemint.com/market/wall-st-rises-as-megacaps-financials-offset-micron-warning-impact-11797622250549.html",
+        "published": "Sat, 19 Dec 2026 01:00:50 +0530",
         "source": "Mint Markets"
-      }
-    ],
-    "PPLPHARMA": [
+      },
       {
-        "title": "Piramal Finance bond: Get 9.15% fixed return every year; check maturity date, minimum investment, credit rating",
-        "url": "https://www.livemint.com/market/piramal-finance-bond-get-9-15-fixed-return-every-year-check-maturity-date-minimum-investment-credit-rating-11797578430164.html",
-        "published": "Fri, 18 Dec 2026 13:17:49 +0530",
+        "title": "L&amp;T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Should you buy? Target price",
+        "url": "https://www.livemint.com/market/stock-market-news/lt-finance-stock-up-247-in-5-yrs-icici-securities-sees-39-upside-in-this-nbfc-stock-should-you-buy-target-pri-11797612694716.html",
+        "published": "Fri, 18 Dec 2026 22:25:55 +0530",
         "source": "Mint Markets"
       }
     ],
@@ -899,6 +875,14 @@
         "title": "Nifty prediction for Monday, December 21: Experts see pullback towards 26,000; Lupin, L&amp;T top stocks to buy",
         "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-december-21-experts-see-pullback-towards-26-000-lupin-l-t-top-stocks-to-buy-11797610327893.html",
         "published": "Fri, 18 Dec 2026 21:50:25 +0530",
+        "source": "Mint Markets"
+      }
+    ],
+    "INDUSINDBK": [
+      {
+        "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+        "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
+        "published": "Fri, 18 Dec 2026 23:17:33 +0530",
         "source": "Mint Markets"
       }
     ],
@@ -912,17 +896,9 @@
     ],
     "IDFCFIRSTB": [
       {
-        "title": "Bitcoin and memecoins among 5 asset categories investors choose as their first investment. Check details",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/bitcoin-and-memecoins-among-5-asset-categories-investors-choose-as-their-first-investment-check-details/slideshow/136819696.cms",
-        "published": "Thu, 17 Dec 2026 16:56:08 +0530",
-        "source": "Economic Times Markets"
-      }
-    ],
-    "UPL": [
-      {
-        "title": "Multibagger small-cap stock hits 52-week high, quadruples investor wealth in 8 months; up 144% in 2026 | Check target",
-        "url": "https://www.livemint.com/market/stock-market-news/multibagger-small-cap-stock-hits-52-week-high-quadruples-investor-wealth-in-8-months-up-144-in-2026-check-target-11797575025151.html",
-        "published": "Fri, 18 Dec 2026 12:48:52 +0530",
+        "title": "CLO Mixes Private Credit, Syndicated Debt in First for US Market",
+        "url": "https://www.livemint.com/market/clo-mixes-private-credit-syndicated-debt-in-first-for-us-market-11797624715400.html",
+        "published": "Sat, 19 Dec 2026 01:41:55 +0530",
         "source": "Mint Markets"
       }
     ]
@@ -2346,6 +2322,39 @@
         "beta": 0.334
       },
       "fundamentals_asof": "2026-12-18T15:47:48+05:30"
+    },
+    {
+      "symbol": "YESBANK",
+      "company": "Yes Bank Limited",
+      "close": 18.58,
+      "daily_change_pct": 4.7941,
+      "return_20d_pct": 4.148,
+      "alpha_20d_pct": 3.3083,
+      "rsi14": 61.0407,
+      "atr14": 0.4862,
+      "ema20": 17.8516,
+      "ema50": 18.2875,
+      "ema200": 20.3395,
+      "relative_volume": 2.7793,
+      "turnover_crore": 489.2841,
+      "trend_score": 83,
+      "direction": "green",
+      "last_price_bar": "2026-12-18 00:00:00",
+      "entry_reference": 18.8075,
+      "stop_reference": 18.0783,
+      "target_1_reference": 19.9015,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 13.4638,
+        "forward_pe": 10.6905,
+        "pb": 1.0782,
+        "roe": 0.0817,
+        "debt_to_equity": null,
+        "revenue_growth": 0.237,
+        "free_cashflow": null,
+        "beta": 0.621
+      },
+      "fundamentals_asof": "2026-12-19T12:03:25+05:30"
     },
     {
       "symbol": "ADANIENT",
@@ -5210,6 +5219,39 @@
       "fundamentals_asof": "2026-12-12T07:19:34+05:30"
     },
     {
+      "symbol": "ZYDUSLIFE",
+      "company": "Zydus Lifesciences Limited",
+      "close": 1339.3,
+      "daily_change_pct": 0.4349,
+      "return_20d_pct": 11.3393,
+      "alpha_20d_pct": 10.4995,
+      "rsi14": 74.298,
+      "atr14": 34.5562,
+      "ema20": 1241.9575,
+      "ema50": 1206.1645,
+      "ema200": 1107.4827,
+      "relative_volume": 0.9979,
+      "turnover_crore": 195.091,
+      "trend_score": 83,
+      "direction": "green",
+      "last_price_bar": "2026-12-18 00:00:00",
+      "entry_reference": 1347.69,
+      "stop_reference": 1295.8557,
+      "target_1_reference": 1425.4414,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 31.9413,
+        "forward_pe": 27.1216,
+        "pb": 4.8017,
+        "roe": 0.1472,
+        "debt_to_equity": 46.059,
+        "revenue_growth": 0.292,
+        "free_cashflow": 13829624832.0,
+        "beta": 0.32
+      },
+      "fundamentals_asof": "2026-12-19T12:03:25+05:30"
+    },
+    {
       "symbol": "LICI",
       "company": "Life Insurance Corporation Of India",
       "close": 413.9,
@@ -5298,39 +5340,6 @@
         "beta": 0.199
       },
       "fundamentals_asof": "2026-12-16T21:04:43+05:30"
-    },
-    {
-      "symbol": "ZYDUSLIFE",
-      "company": "Zydus Lifesciences Limited",
-      "close": 1254.9,
-      "daily_change_pct": 0.4724,
-      "return_20d_pct": 4.0547,
-      "alpha_20d_pct": 1.5944,
-      "rsi14": 63.5973,
-      "atr14": 30.4798,
-      "ema20": 1208.2567,
-      "ema50": 1187.3929,
-      "ema200": 1098.9349,
-      "relative_volume": 1.1787,
-      "turnover_crore": 191.2709,
-      "trend_score": 100,
-      "direction": "green",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 1266.027,
-      "stop_reference": 1220.3073,
-      "target_1_reference": 1334.6065,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {
-        "pe": 29.9857,
-        "forward_pe": 25.4141,
-        "pb": 4.4991,
-        "roe": 0.1472,
-        "debt_to_equity": 46.059,
-        "revenue_growth": 0.292,
-        "free_cashflow": 13829624832.0,
-        "beta": 0.32
-      },
-      "fundamentals_asof": "2026-12-12T21:12:13+05:30"
     },
     {
       "symbol": "JSWSTEEL",
@@ -6411,39 +6420,6 @@
         "beta": 0.236
       },
       "fundamentals_asof": "2026-12-16T18:05:13+05:30"
-    },
-    {
-      "symbol": "YESBANK",
-      "company": "Yes Bank Limited",
-      "close": 18.06,
-      "daily_change_pct": -0.0553,
-      "return_20d_pct": 2.0916,
-      "alpha_20d_pct": -0.3688,
-      "rsi14": 54.6845,
-      "atr14": 0.4826,
-      "ema20": 17.7323,
-      "ema50": 18.346,
-      "ema200": 20.5021,
-      "relative_volume": 0.7684,
-      "turnover_crore": 153.0132,
-      "trend_score": 50,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 18.2665,
-      "stop_reference": 17.5426,
-      "target_1_reference": 19.3523,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {
-        "pe": 13.3778,
-        "forward_pe": 10.3913,
-        "pb": 1.048,
-        "roe": 0.0817,
-        "debt_to_equity": null,
-        "revenue_growth": 0.237,
-        "free_cashflow": null,
-        "beta": 0.621
-      },
-      "fundamentals_asof": "2026-12-12T21:12:13+05:30"
     },
     {
       "symbol": "HINDZINC",
@@ -9218,39 +9194,6 @@
       "fundamentals_asof": null
     },
     {
-      "symbol": "ZENTEC",
-      "company": "Zen Technologies Limited",
-      "close": 1993.9,
-      "daily_change_pct": -2.2694,
-      "return_20d_pct": 13.6255,
-      "alpha_20d_pct": 11.1651,
-      "rsi14": 66.7389,
-      "atr14": 74.8292,
-      "ema20": 1866.6158,
-      "ema50": 1778.4226,
-      "ema200": 1668.6424,
-      "relative_volume": 0.5206,
-      "turnover_crore": 88.905,
-      "trend_score": 83,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 2037.066,
-      "stop_reference": 1924.8222,
-      "target_1_reference": 2205.4317,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {
-        "pe": 85.6838,
-        "forward_pe": 36.5476,
-        "pb": 9.0594,
-        "roe": 0.1215,
-        "debt_to_equity": 1.392,
-        "revenue_growth": 0.988,
-        "free_cashflow": -2295943680.0,
-        "beta": 0.378
-      },
-      "fundamentals_asof": "2026-12-12T21:12:13+05:30"
-    },
-    {
       "symbol": "ARIS",
       "company": "Arisinfra Solutions Limited",
       "close": 205.95,
@@ -11282,6 +11225,39 @@
       "fundamentals_asof": "2026-11-20T17:58:59+05:30"
     },
     {
+      "symbol": "ZENTEC",
+      "company": "Zen Technologies Limited",
+      "close": 1857.7,
+      "daily_change_pct": -0.0914,
+      "return_20d_pct": 7.7552,
+      "alpha_20d_pct": 6.9155,
+      "rsi14": 51.5855,
+      "atr14": 73.8989,
+      "ema20": 1867.3589,
+      "ema50": 1791.9664,
+      "ema200": 1674.0598,
+      "relative_volume": 0.3171,
+      "turnover_crore": 53.201,
+      "trend_score": 66,
+      "direction": "red",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 1897.6878,
+      "stop_reference": 1786.8395,
+      "target_1_reference": 2063.9603,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 79.9145,
+        "forward_pe": 34.0868,
+        "pb": 8.4495,
+        "roe": 0.1215,
+        "debt_to_equity": 1.392,
+        "revenue_growth": 0.988,
+        "free_cashflow": -2295943680.0,
+        "beta": 0.378
+      },
+      "fundamentals_asof": "2026-12-19T12:03:25+05:30"
+    },
+    {
       "symbol": "MTNL",
       "company": "Mahanagar Telephone Nigam Limited",
       "close": 25.48,
@@ -11532,6 +11508,39 @@
         "beta": 0.181
       },
       "fundamentals_asof": "2026-12-16T10:29:19+05:30"
+    },
+    {
+      "symbol": "YATHARTH",
+      "company": "Yatharth Hospital & Trauma Care Services Limited",
+      "close": 1131.2,
+      "daily_change_pct": 3.8751,
+      "return_20d_pct": 4.8864,
+      "alpha_20d_pct": 4.0467,
+      "rsi14": 62.4835,
+      "atr14": 35.1761,
+      "ema20": 1090.3716,
+      "ema50": 1055.6121,
+      "ema200": 917.8329,
+      "relative_volume": 2.4414,
+      "turnover_crore": 49.0425,
+      "trend_score": 100,
+      "direction": "green",
+      "last_price_bar": "2026-12-18 00:00:00",
+      "entry_reference": 1143.9834,
+      "stop_reference": 1091.2191,
+      "target_1_reference": 1223.1297,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 57.3529,
+        "forward_pe": 38.7329,
+        "pb": 5.81,
+        "roe": 0.1,
+        "debt_to_equity": 24.654,
+        "revenue_growth": 0.544,
+        "free_cashflow": -1931597440.0,
+        "beta": 0.955
+      },
+      "fundamentals_asof": "2026-12-19T12:03:25+05:30"
     },
     {
       "symbol": "JMFINANCIL",
@@ -12410,6 +12419,39 @@
       "fundamentals_asof": null
     },
     {
+      "symbol": "ZEEL",
+      "company": "Zee Entertainment Enterprises Limited",
+      "close": 63.63,
+      "daily_change_pct": -1.1189,
+      "return_20d_pct": -10.9821,
+      "alpha_20d_pct": -11.8218,
+      "rsi14": 34.8414,
+      "atr14": 2.3207,
+      "ema20": 67.4808,
+      "ema50": 70.6347,
+      "ema200": 81.6846,
+      "relative_volume": 0.7106,
+      "turnover_crore": 42.9366,
+      "trend_score": 0,
+      "direction": "red",
+      "last_price_bar": "2026-12-18 00:00:00",
+      "entry_reference": 64.9797,
+      "stop_reference": 61.4987,
+      "target_1_reference": 70.2013,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 34.8251,
+        "forward_pe": 9.2618,
+        "pb": 0.4937,
+        "roe": 0.0143,
+        "debt_to_equity": 0.523,
+        "revenue_growth": 0.13,
+        "free_cashflow": 2263124992.0,
+        "beta": 0.709
+      },
+      "fundamentals_asof": "2026-12-19T12:03:25+05:30"
+    },
+    {
       "symbol": "OLECTRA",
       "company": "Olectra Greentech Limited",
       "close": 958.0,
@@ -13193,39 +13235,6 @@
       "fundamentals_asof": null
     },
     {
-      "symbol": "ZEEL",
-      "company": "Zee Entertainment Enterprises Limited",
-      "close": 67.62,
-      "daily_change_pct": -0.0739,
-      "return_20d_pct": -8.0,
-      "alpha_20d_pct": -10.4603,
-      "rsi14": 45.1602,
-      "atr14": 2.2975,
-      "ema20": 68.5899,
-      "ema50": 71.6771,
-      "ema200": 82.7676,
-      "relative_volume": 0.3856,
-      "turnover_crore": 38.4379,
-      "trend_score": 0,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 68.2863,
-      "stop_reference": 64.84,
-      "target_1_reference": 73.4557,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {
-        "pe": 36.123,
-        "forward_pe": 9.817,
-        "pb": 0.5233,
-        "roe": 0.0143,
-        "debt_to_equity": 0.523,
-        "revenue_growth": 0.13,
-        "free_cashflow": 2263124992.0,
-        "beta": 0.709
-      },
-      "fundamentals_asof": "2026-12-12T21:12:13+05:30"
-    },
-    {
       "symbol": "JSWENERGY",
       "company": "JSW Energy Limited",
       "close": 495.0,
@@ -13548,39 +13557,6 @@
       "last_checked_at_ist": "2026-12-17T20:01:23+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
-    },
-    {
-      "symbol": "YATRA",
-      "company": "Yatra Online Limited",
-      "close": 95.9,
-      "daily_change_pct": 3.2737,
-      "return_20d_pct": 17.1369,
-      "alpha_20d_pct": 15.2981,
-      "rsi14": 61.7657,
-      "atr14": 5.4508,
-      "ema20": 87.9757,
-      "ema50": 90.0303,
-      "ema200": 109.2837,
-      "relative_volume": 0.3166,
-      "turnover_crore": 36.4203,
-      "trend_score": 66,
-      "direction": "green",
-      "last_price_bar": "2026-12-10 00:00:00",
-      "entry_reference": 97.0437,
-      "stop_reference": 88.8675,
-      "target_1_reference": 109.3081,
-      "last_checked_at_ist": "2026-12-12T06:12:25+05:30",
-      "fundamentals": {
-        "pe": 45.8485,
-        "forward_pe": 19.0714,
-        "pb": 1.7158,
-        "roe": null,
-        "debt_to_equity": 12.403,
-        "revenue_growth": -0.104,
-        "free_cashflow": null,
-        "beta": 0.492
-      },
-      "fundamentals_asof": "2026-11-18T18:07:16+05:30"
     },
     {
       "symbol": "IDEAFORGE",
@@ -14057,6 +14033,39 @@
       "fundamentals_asof": null
     },
     {
+      "symbol": "XPROINDIA",
+      "company": "Xpro India Limited",
+      "close": 1354.9,
+      "daily_change_pct": 2.3725,
+      "return_20d_pct": 7.737,
+      "alpha_20d_pct": 6.8972,
+      "rsi14": 68.5703,
+      "atr14": 69.2489,
+      "ema20": 1196.6939,
+      "ema50": 1167.8941,
+      "ema200": 1139.6053,
+      "relative_volume": 1.102,
+      "turnover_crore": 33.0231,
+      "trend_score": 100,
+      "direction": "green",
+      "last_price_bar": "2026-12-18 00:00:00",
+      "entry_reference": 1378.752,
+      "stop_reference": 1274.8786,
+      "target_1_reference": 1534.5621,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 89.4323,
+        "forward_pe": null,
+        "pb": 4.1011,
+        "roe": 0.0466,
+        "debt_to_equity": 38.843,
+        "revenue_growth": 0.474,
+        "free_cashflow": -1702317824.0,
+        "beta": -0.268
+      },
+      "fundamentals_asof": "2026-12-19T12:03:25+05:30"
+    },
+    {
       "symbol": "JINDALSTEL",
       "company": "JINDAL STEEL LIMITED",
       "close": 1104.0,
@@ -14364,39 +14373,6 @@
       "last_checked_at_ist": "2026-12-17T01:43:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
-    },
-    {
-      "symbol": "ZAGGLE",
-      "company": "Zaggle Prepaid Ocean Services Limited",
-      "close": 166.1,
-      "daily_change_pct": 1.8269,
-      "return_20d_pct": -4.0051,
-      "alpha_20d_pct": -6.4654,
-      "rsi14": 52.9669,
-      "atr14": 7.6196,
-      "ema20": 163.1074,
-      "ema50": 166.4882,
-      "ema200": 206.5596,
-      "relative_volume": 0.9145,
-      "turnover_crore": 31.0555,
-      "trend_score": 33,
-      "direction": "green",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 169.1777,
-      "stop_reference": 157.7483,
-      "target_1_reference": 186.3217,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {
-        "pe": 19.0993,
-        "forward_pe": 10.006,
-        "pb": 1.5354,
-        "roe": 0.086,
-        "debt_to_equity": 2.25,
-        "revenue_growth": 0.342,
-        "free_cashflow": 1750630016.0,
-        "beta": 0.625
-      },
-      "fundamentals_asof": "2026-12-12T21:12:13+05:30"
     },
     {
       "symbol": "TMB",
@@ -15830,39 +15806,6 @@
       "fundamentals_asof": null
     },
     {
-      "symbol": "ZENSARTECH",
-      "company": "Zensar Technologies Limited",
-      "close": 587.75,
-      "daily_change_pct": -0.8853,
-      "return_20d_pct": 5.0022,
-      "alpha_20d_pct": 2.5419,
-      "rsi14": 62.2636,
-      "atr14": 20.2865,
-      "ema20": 557.3904,
-      "ema50": 529.2593,
-      "ema200": 528.5383,
-      "relative_volume": 0.5343,
-      "turnover_crore": 22.969,
-      "trend_score": 83,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 594.8874,
-      "stop_reference": 564.4576,
-      "target_1_reference": 640.5321,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {
-        "pe": 17.2152,
-        "forward_pe": 15.3681,
-        "pb": 2.7566,
-        "roe": 0.1715,
-        "debt_to_equity": 1.325,
-        "revenue_growth": 0.115,
-        "free_cashflow": 3250125056.0,
-        "beta": 0.086
-      },
-      "fundamentals_asof": "2026-12-12T21:12:13+05:30"
-    },
-    {
       "symbol": "SWANCORP",
       "company": "SWAN CORP LIMITED",
       "close": 273.91,
@@ -16794,6 +16737,39 @@
       "last_checked_at_ist": "2026-12-17T21:41:19+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
+    },
+    {
+      "symbol": "ZENSARTECH",
+      "company": "Zensar Technologies Limited",
+      "close": 561.9,
+      "daily_change_pct": -0.1333,
+      "return_20d_pct": 8.9798,
+      "alpha_20d_pct": 8.1401,
+      "rsi14": 52.804,
+      "atr14": 19.3284,
+      "ema20": 560.2232,
+      "ema50": 535.7366,
+      "ema200": 530.3781,
+      "relative_volume": 0.4598,
+      "turnover_crore": 19.9042,
+      "trend_score": 83,
+      "direction": "red",
+      "last_price_bar": "2026-12-18 00:00:00",
+      "entry_reference": 567.132,
+      "stop_reference": 538.1394,
+      "target_1_reference": 610.6209,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 17.2152,
+        "forward_pe": 15.3681,
+        "pb": 2.7566,
+        "roe": 0.1715,
+        "debt_to_equity": 1.325,
+        "revenue_growth": 0.115,
+        "free_cashflow": 3250125056.0,
+        "beta": 0.086
+      },
+      "fundamentals_asof": "2026-12-12T21:12:13+05:30"
     },
     {
       "symbol": "VISL",
@@ -17844,39 +17820,6 @@
       "last_checked_at_ist": "2026-12-18T22:11:09+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
-    },
-    {
-      "symbol": "ZFCVINDIA",
-      "company": "ZF Commercial Vehicle Control Systems India Limited",
-      "close": 2067.6001,
-      "daily_change_pct": 0.0436,
-      "return_20d_pct": -10.6444,
-      "alpha_20d_pct": -13.1047,
-      "rsi14": 39.2446,
-      "atr14": 68.5193,
-      "ema20": 2145.6624,
-      "ema50": 2207.2462,
-      "ema200": 2340.769,
-      "relative_volume": 0.8923,
-      "turnover_crore": 16.6374,
-      "trend_score": 0,
-      "direction": "green",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 2089.2703,
-      "stop_reference": 1986.4914,
-      "target_1_reference": 2243.4387,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {
-        "pe": 45.6124,
-        "forward_pe": 33.811,
-        "pb": 6.0605,
-        "roe": 0.1423,
-        "debt_to_equity": 1.337,
-        "revenue_growth": 0.331,
-        "free_cashflow": 1359466112.0,
-        "beta": 0.066
-      },
-      "fundamentals_asof": "2026-12-11T01:32:15+05:30"
     },
     {
       "symbol": "GRAVITA",
@@ -22427,6 +22370,39 @@
       "fundamentals_asof": null
     },
     {
+      "symbol": "ZAGGLE",
+      "company": "Zaggle Prepaid Ocean Services Limited",
+      "close": 157.64,
+      "daily_change_pct": -0.5426,
+      "return_20d_pct": 2.0588,
+      "alpha_20d_pct": 1.2191,
+      "rsi14": 44.2321,
+      "atr14": 6.6512,
+      "ema20": 161.7508,
+      "ema50": 165.2799,
+      "ema200": 204.0719,
+      "relative_volume": 0.2832,
+      "turnover_crore": 9.1072,
+      "trend_score": 16,
+      "direction": "red",
+      "last_price_bar": "2026-12-18 00:00:00",
+      "entry_reference": 160.6406,
+      "stop_reference": 150.6638,
+      "target_1_reference": 175.6058,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 19.0993,
+        "forward_pe": 10.006,
+        "pb": 1.5354,
+        "roe": 0.086,
+        "debt_to_equity": 2.25,
+        "revenue_growth": 0.342,
+        "free_cashflow": 1750630016.0,
+        "beta": 0.625
+      },
+      "fundamentals_asof": "2026-12-12T21:12:13+05:30"
+    },
+    {
       "symbol": "HUDCO",
       "company": "Housing & Urban Development Corporation Limited",
       "close": 148.9,
@@ -22811,6 +22787,39 @@
       "fundamentals_asof": null
     },
     {
+      "symbol": "ZYDUSWELL",
+      "company": "Zydus Wellness Limited",
+      "close": 433.75,
+      "daily_change_pct": 0.3122,
+      "return_20d_pct": -4.8481,
+      "alpha_20d_pct": -5.6878,
+      "rsi14": 38.4138,
+      "atr14": 13.9412,
+      "ema20": 444.5701,
+      "ema50": 465.3195,
+      "ema200": 484.8303,
+      "relative_volume": 1.4342,
+      "turnover_crore": 8.5108,
+      "trend_score": 16,
+      "direction": "green",
+      "last_price_bar": "2026-12-18 00:00:00",
+      "entry_reference": 441.381,
+      "stop_reference": 420.4692,
+      "target_1_reference": 472.7486,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 57.414,
+        "forward_pe": 28.0155,
+        "pb": 2.4317,
+        "roe": 0.0424,
+        "debt_to_equity": 53.613,
+        "revenue_growth": 0.732,
+        "free_cashflow": 2673625088.0,
+        "beta": -0.056
+      },
+      "fundamentals_asof": "2026-12-04T10:59:09+05:30"
+    },
+    {
       "symbol": "WINDLAS",
       "company": "Windlas Biotech Limited",
       "close": 895.3,
@@ -22905,6 +22914,39 @@
       "last_checked_at_ist": "2026-12-17T21:41:19+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
+    },
+    {
+      "symbol": "YATRA",
+      "company": "Yatra Online Limited",
+      "close": 101.55,
+      "daily_change_pct": -0.3141,
+      "return_20d_pct": 12.8961,
+      "alpha_20d_pct": 12.0563,
+      "rsi14": 66.6756,
+      "atr14": 4.7267,
+      "ema20": 93.8064,
+      "ema50": 92.3183,
+      "ema200": 108.413,
+      "relative_volume": 0.1946,
+      "turnover_crore": 8.3056,
+      "trend_score": 83,
+      "direction": "red",
+      "last_price_bar": "2026-12-18 00:00:00",
+      "entry_reference": 102.2541,
+      "stop_reference": 95.1641,
+      "target_1_reference": 112.8891,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 45.8485,
+        "forward_pe": 19.0714,
+        "pb": 1.7158,
+        "roe": null,
+        "debt_to_equity": 12.403,
+        "revenue_growth": -0.104,
+        "free_cashflow": null,
+        "beta": 0.492
+      },
+      "fundamentals_asof": "2026-11-18T18:07:16+05:30"
     },
     {
       "symbol": "SURAKSHA",
@@ -23215,30 +23257,6 @@
       "stop_reference": 911.0317,
       "target_1_reference": 1028.2324,
       "last_checked_at_ist": "2026-12-18T19:42:25+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
-      "symbol": "YATHARTH",
-      "company": "Yatharth Hospital & Trauma Care Services Limited",
-      "close": 1100.2,
-      "daily_change_pct": 0.1821,
-      "return_20d_pct": 3.7093,
-      "alpha_20d_pct": 1.0704,
-      "rsi14": 56.0225,
-      "atr14": 35.2654,
-      "ema20": 1086.5657,
-      "ema50": 1048.4697,
-      "ema200": 912.6143,
-      "relative_volume": 0.3361,
-      "turnover_crore": 7.8463,
-      "trend_score": 83,
-      "direction": "green",
-      "last_price_bar": "2026-12-15 00:00:00",
-      "entry_reference": 1111.0176,
-      "stop_reference": 1058.1195,
-      "target_1_reference": 1190.3649,
-      "last_checked_at_ist": "2026-12-15T13:58:45+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -24414,6 +24432,39 @@
       "last_checked_at_ist": "2026-12-18T19:42:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
+    },
+    {
+      "symbol": "ZFCVINDIA",
+      "company": "ZF Commercial Vehicle Control Systems India Limited",
+      "close": 2020.4,
+      "daily_change_pct": -0.4386,
+      "return_20d_pct": -9.872,
+      "alpha_20d_pct": -10.7117,
+      "rsi14": 34.9116,
+      "atr14": 69.6128,
+      "ema20": 2112.014,
+      "ema50": 2183.2659,
+      "ema200": 2339.9918,
+      "relative_volume": 0.3292,
+      "turnover_crore": 6.3786,
+      "trend_score": 0,
+      "direction": "red",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 2045.9838,
+      "stop_reference": 1941.5647,
+      "target_1_reference": 2202.6125,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 45.6124,
+        "forward_pe": 33.811,
+        "pb": 6.0605,
+        "roe": 0.1423,
+        "debt_to_equity": 1.337,
+        "revenue_growth": 0.331,
+        "free_cashflow": 1359466112.0,
+        "beta": 0.066
+      },
+      "fundamentals_asof": "2026-12-11T01:32:15+05:30"
     },
     {
       "symbol": "RISHABH",
@@ -26113,21 +26164,21 @@
       "close": 655.75,
       "daily_change_pct": -1.1606,
       "return_20d_pct": -1.1084,
-      "alpha_20d_pct": -2.822,
+      "alpha_20d_pct": -1.9482,
       "rsi14": 46.1982,
       "atr14": 33.8585,
       "ema20": 665.1417,
       "ema50": 686.673,
-      "ema200": 606.7546,
-      "relative_volume": 0.2586,
-      "turnover_crore": 4.5734,
+      "ema200": 606.776,
+      "relative_volume": 0.2587,
+      "turnover_crore": 4.5739,
       "trend_score": 0,
       "direction": "red",
       "last_price_bar": "2026-12-17 00:00:00",
       "entry_reference": 670.8891,
       "stop_reference": 620.1014,
       "target_1_reference": 747.0707,
-      "last_checked_at_ist": "2026-12-17T16:41:53+05:30",
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -26966,30 +27017,6 @@
       "fundamentals_asof": null
     },
     {
-      "symbol": "XTRANET",
-      "company": "Xtranet Technologies Limited",
-      "close": 239.3,
-      "daily_change_pct": -4.3374,
-      "return_20d_pct": -12.7757,
-      "alpha_20d_pct": -14.6145,
-      "rsi14": 38.2395,
-      "atr14": 13.5567,
-      "ema20": 257.1038,
-      "ema50": 258.5781,
-      "ema200": null,
-      "relative_volume": 0.8107,
-      "turnover_crore": 4.0747,
-      "trend_score": 0,
-      "direction": "red",
-      "last_price_bar": "2026-12-10 00:00:00",
-      "entry_reference": 252.9048,
-      "stop_reference": 232.5698,
-      "target_1_reference": 283.4073,
-      "last_checked_at_ist": "2026-12-12T06:12:25+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
       "symbol": "SBFC",
       "company": "SBFC Finance Limited",
       "close": 79.25,
@@ -27405,39 +27432,6 @@
       "last_checked_at_ist": "2026-12-17T16:15:28+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
-    },
-    {
-      "symbol": "ZYDUSWELL",
-      "company": "Zydus Wellness Limited",
-      "close": 432.4,
-      "daily_change_pct": 0.9102,
-      "return_20d_pct": -5.3,
-      "alpha_20d_pct": -7.0136,
-      "rsi14": 37.2871,
-      "atr14": 14.0059,
-      "ema20": 445.7091,
-      "ema50": 466.6081,
-      "ema200": 485.4673,
-      "relative_volume": 0.6446,
-      "turnover_crore": 3.7704,
-      "trend_score": 0,
-      "direction": "green",
-      "last_price_bar": "2026-12-17 00:00:00",
-      "entry_reference": 435.3189,
-      "stop_reference": 414.3101,
-      "target_1_reference": 466.8321,
-      "last_checked_at_ist": "2026-12-17T16:15:28+05:30",
-      "fundamentals": {
-        "pe": 57.414,
-        "forward_pe": 28.0155,
-        "pb": 2.4317,
-        "roe": 0.0424,
-        "debt_to_equity": 53.613,
-        "revenue_growth": 0.732,
-        "free_cashflow": 2673625088.0,
-        "beta": -0.056
-      },
-      "fundamentals_asof": "2026-12-04T10:59:09+05:30"
     },
     {
       "symbol": "SPORTKING",
@@ -28285,6 +28279,30 @@
       "stop_reference": 101.0463,
       "target_1_reference": 114.9626,
       "last_checked_at_ist": "2026-12-17T16:15:28+05:30",
+      "fundamentals": {},
+      "fundamentals_asof": null
+    },
+    {
+      "symbol": "XTRANET",
+      "company": "Xtranet Technologies Limited",
+      "close": 215.1,
+      "daily_change_pct": -1.9375,
+      "return_20d_pct": -15.7462,
+      "alpha_20d_pct": -16.5859,
+      "rsi14": 34.0858,
+      "atr14": 13.4806,
+      "ema20": 240.1476,
+      "ema50": 250.3139,
+      "ema200": null,
+      "relative_volume": 0.8267,
+      "turnover_crore": 3.3156,
+      "trend_score": 0,
+      "direction": "red",
+      "last_price_bar": "2026-12-18 00:00:00",
+      "entry_reference": 226.6524,
+      "stop_reference": 206.4314,
+      "target_1_reference": 256.9838,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -29723,6 +29741,39 @@
       "fundamentals_asof": null
     },
     {
+      "symbol": "ZIMLAB",
+      "company": "Zim Laboratories Limited",
+      "close": 152.46,
+      "daily_change_pct": 2.8121,
+      "return_20d_pct": 12.5415,
+      "alpha_20d_pct": 11.7018,
+      "rsi14": 54.8563,
+      "atr14": 8.4692,
+      "ema20": 150.2108,
+      "ema50": 144.005,
+      "ema200": 119.6244,
+      "relative_volume": 0.5249,
+      "turnover_crore": 2.8726,
+      "trend_score": 83,
+      "direction": "green",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 155.811,
+      "stop_reference": 143.1071,
+      "target_1_reference": 174.8668,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 268.6038,
+        "forward_pe": null,
+        "pb": 2.6257,
+        "roe": 0.0076,
+        "debt_to_equity": 51.682,
+        "revenue_growth": 0.189,
+        "free_cashflow": -307371008.0,
+        "beta": 0.792
+      },
+      "fundamentals_asof": "2026-11-27T19:41:27+05:30"
+    },
+    {
       "symbol": "EIMCOELECO",
       "company": "Eimco Elecon (India) Limited",
       "close": 2754.6001,
@@ -30824,39 +30875,6 @@
       "fundamentals_asof": "2026-12-01T01:56:11+05:30"
     },
     {
-      "symbol": "ZOTA",
-      "company": "Zota Health Care LImited",
-      "close": 1368.0,
-      "daily_change_pct": -0.197,
-      "return_20d_pct": 5.0127,
-      "alpha_20d_pct": 2.5523,
-      "rsi14": 60.3716,
-      "atr14": 47.8816,
-      "ema20": 1328.4554,
-      "ema50": 1298.3347,
-      "ema200": 1301.71,
-      "relative_volume": 0.6543,
-      "turnover_crore": 2.5201,
-      "trend_score": 83,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 1389.774,
-      "stop_reference": 1317.9515,
-      "target_1_reference": 1497.5077,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {
-        "pe": null,
-        "forward_pe": null,
-        "pb": 7.5599,
-        "roe": -0.2409,
-        "debt_to_equity": 43.21,
-        "revenue_growth": 0.546,
-        "free_cashflow": -1942240640.0,
-        "beta": 0.349
-      },
-      "fundamentals_asof": "2026-12-04T10:59:09+05:30"
-    },
-    {
       "symbol": "SPANDANA",
       "company": "Spandana Sphoorty Financial Limited",
       "close": 162.34,
@@ -31624,12 +31642,12 @@
       "close": 3427.5,
       "daily_change_pct": 0.1637,
       "return_20d_pct": -8.3532,
-      "alpha_20d_pct": -10.0667,
+      "alpha_20d_pct": -9.1929,
       "rsi14": 43.2153,
       "atr14": 141.7042,
       "ema20": 3533.8793,
-      "ema50": 3598.6868,
-      "ema200": 3086.5748,
+      "ema50": 3598.6874,
+      "ema200": 3087.4807,
       "relative_volume": 0.5187,
       "turnover_crore": 2.2762,
       "trend_score": 0,
@@ -31638,7 +31656,7 @@
       "entry_reference": 3486.96,
       "stop_reference": 3274.4036,
       "target_1_reference": 3805.7946,
-      "last_checked_at_ist": "2026-12-17T16:15:28+05:30",
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -33809,6 +33827,39 @@
       "fundamentals_asof": null
     },
     {
+      "symbol": "ZOTA",
+      "company": "Zota Health Care LImited",
+      "close": 1324.3,
+      "daily_change_pct": -0.9054,
+      "return_20d_pct": 0.7455,
+      "alpha_20d_pct": -0.0942,
+      "rsi14": 49.24,
+      "atr14": 45.9626,
+      "ema20": 1336.0892,
+      "ema50": 1306.438,
+      "ema200": 1298.2691,
+      "relative_volume": 0.4368,
+      "turnover_crore": 1.6346,
+      "trend_score": 50,
+      "direction": "red",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 1351.8984,
+      "stop_reference": 1282.9545,
+      "target_1_reference": 1455.3142,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": null,
+        "forward_pe": null,
+        "pb": 7.5599,
+        "roe": -0.2409,
+        "debt_to_equity": 43.21,
+        "revenue_growth": 0.546,
+        "free_cashflow": -1942240640.0,
+        "beta": 0.349
+      },
+      "fundamentals_asof": "2026-12-04T10:59:09+05:30"
+    },
+    {
       "symbol": "MUTHOOTMF",
       "company": "Muthoot Microfin Limited",
       "close": 146.41,
@@ -35387,30 +35438,6 @@
       "fundamentals_asof": null
     },
     {
-      "symbol": "XPROINDIA",
-      "company": "Xpro India Limited",
-      "close": 1140.3,
-      "daily_change_pct": -1.11,
-      "return_20d_pct": 3.0454,
-      "alpha_20d_pct": 1.2065,
-      "rsi14": 46.7346,
-      "atr14": 46.1261,
-      "ema20": 1165.3207,
-      "ema50": 1152.0528,
-      "ema200": 1135.2648,
-      "relative_volume": 0.2371,
-      "turnover_crore": 1.2986,
-      "trend_score": 33,
-      "direction": "red",
-      "last_price_bar": "2026-12-10 00:00:00",
-      "entry_reference": 1167.9312,
-      "stop_reference": 1098.742,
-      "target_1_reference": 1271.7149,
-      "last_checked_at_ist": "2026-12-12T06:12:25+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
       "symbol": "WENDT",
       "company": "Wendt (India) Limited",
       "close": 6634.5,
@@ -36596,30 +36623,6 @@
       "fundamentals_asof": null
     },
     {
-      "symbol": "XCHANGING",
-      "company": "Xchanging Solutions Limited",
-      "close": 60.46,
-      "daily_change_pct": 1.7845,
-      "return_20d_pct": 0.2155,
-      "alpha_20d_pct": -1.6234,
-      "rsi14": 61.5934,
-      "atr14": 2.4509,
-      "ema20": 57.3379,
-      "ema50": 58.2908,
-      "ema200": 62.6302,
-      "relative_volume": 2.8777,
-      "turnover_crore": 1.0843,
-      "trend_score": 83,
-      "direction": "green",
-      "last_price_bar": "2026-12-10 00:00:00",
-      "entry_reference": 61.5228,
-      "stop_reference": 57.8464,
-      "target_1_reference": 67.0374,
-      "last_checked_at_ist": "2026-12-12T06:12:25+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
       "symbol": "DIGITIDE",
       "company": "Digitide Solutions Limited",
       "close": 53.63,
@@ -37362,6 +37365,39 @@
       "last_checked_at_ist": "2026-12-18T19:42:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
+    },
+    {
+      "symbol": "ZUARI",
+      "company": "Zuari Agro Chemicals Limited",
+      "close": 177.89,
+      "daily_change_pct": 0.0281,
+      "return_20d_pct": -3.5618,
+      "alpha_20d_pct": -4.4015,
+      "rsi14": 36.5958,
+      "atr14": 5.624,
+      "ema20": 183.8529,
+      "ema50": 191.6369,
+      "ema200": 220.6125,
+      "relative_volume": 1.2011,
+      "turnover_crore": 0.9833,
+      "trend_score": 16,
+      "direction": "green",
+      "last_price_bar": "2026-12-18 00:00:00",
+      "entry_reference": 184.8189,
+      "stop_reference": 176.3829,
+      "target_1_reference": 197.4729,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 4.5381,
+        "forward_pe": 42.7744,
+        "pb": 0.3081,
+        "roe": 0.0677,
+        "debt_to_equity": 27.537,
+        "revenue_growth": -0.72,
+        "free_cashflow": 2464427520.0,
+        "beta": 0.002
+      },
+      "fundamentals_asof": "2026-11-18T18:50:27+05:30"
     },
     {
       "symbol": "KRYSTAL",
@@ -38852,6 +38888,30 @@
       "fundamentals_asof": null
     },
     {
+      "symbol": "ZEEMEDIA",
+      "company": "Zee Media Corporation Limited",
+      "close": 6.56,
+      "daily_change_pct": -3.3873,
+      "return_20d_pct": -7.2136,
+      "alpha_20d_pct": -8.0533,
+      "rsi14": 39.7295,
+      "atr14": 0.3161,
+      "ema20": 6.939,
+      "ema50": 7.0974,
+      "ema200": 7.7569,
+      "relative_volume": 1.643,
+      "turnover_crore": 0.7607,
+      "trend_score": 16,
+      "direction": "red",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 6.7936,
+      "stop_reference": 6.3193,
+      "target_1_reference": 7.5049,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {},
+      "fundamentals_asof": null
+    },
+    {
       "symbol": "BORANA",
       "company": "Borana Weaves Limited",
       "close": 250.29,
@@ -39592,30 +39652,6 @@
       "stop_reference": 5943.7585,
       "target_1_reference": 6540.2123,
       "last_checked_at_ist": "2026-12-17T20:48:37+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
-      "symbol": "ZEEMEDIA",
-      "company": "Zee Media Corporation Limited",
-      "close": 6.98,
-      "daily_change_pct": -0.5698,
-      "return_20d_pct": -3.19,
-      "alpha_20d_pct": -5.6504,
-      "rsi14": 47.9802,
-      "atr14": 0.2926,
-      "ema20": 7.0243,
-      "ema50": 7.154,
-      "ema200": 7.7965,
-      "relative_volume": 1.2833,
-      "turnover_crore": 0.6932,
-      "trend_score": 16,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 7.1042,
-      "stop_reference": 6.6652,
-      "target_1_reference": 7.7626,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -41285,39 +41321,6 @@
       "fundamentals_asof": null
     },
     {
-      "symbol": "ZIMLAB",
-      "company": "Zim Laboratories Limited",
-      "close": 154.39,
-      "daily_change_pct": -1.222,
-      "return_20d_pct": 9.4809,
-      "alpha_20d_pct": 7.0206,
-      "rsi14": 57.6834,
-      "atr14": 8.433,
-      "ema20": 150.1113,
-      "ema50": 142.896,
-      "ema200": 118.7838,
-      "relative_volume": 0.0935,
-      "turnover_crore": 0.5152,
-      "trend_score": 83,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 158.3561,
-      "stop_reference": 145.7065,
-      "target_1_reference": 177.3304,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {
-        "pe": 268.6038,
-        "forward_pe": null,
-        "pb": 2.6257,
-        "roe": 0.0076,
-        "debt_to_equity": 51.682,
-        "revenue_growth": 0.189,
-        "free_cashflow": -307371008.0,
-        "beta": 0.792
-      },
-      "fundamentals_asof": "2026-11-27T19:41:27+05:30"
-    },
-    {
       "symbol": "ALLDIGI",
       "company": "Alldigi Tech Limited",
       "close": 831.75,
@@ -41338,6 +41341,30 @@
       "stop_reference": 815.0125,
       "target_1_reference": 876.6713,
       "last_checked_at_ist": "2026-12-18T22:11:09+05:30",
+      "fundamentals": {},
+      "fundamentals_asof": null
+    },
+    {
+      "symbol": "YUKEN",
+      "company": "Yuken India Limited",
+      "close": 1007.4,
+      "daily_change_pct": 1.1243,
+      "return_20d_pct": 0.5389,
+      "alpha_20d_pct": -0.3008,
+      "rsi14": 42.0644,
+      "atr14": 51.9398,
+      "ema20": 1035.3853,
+      "ema50": 1048.3522,
+      "ema200": 934.1117,
+      "relative_volume": 0.4103,
+      "turnover_crore": 0.5112,
+      "trend_score": 16,
+      "direction": "green",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 1037.07,
+      "stop_reference": 959.1603,
+      "target_1_reference": 1153.9345,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -41676,6 +41703,39 @@
       "last_checked_at_ist": "2026-12-17T20:01:23+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
+    },
+    {
+      "symbol": "ZUARIIND",
+      "company": "ZUARI INDUSTRIES LIMITED",
+      "close": 224.17,
+      "daily_change_pct": -0.1737,
+      "return_20d_pct": -4.1476,
+      "alpha_20d_pct": -4.9873,
+      "rsi14": 35.5542,
+      "atr14": 7.3848,
+      "ema20": 233.4005,
+      "ema50": 242.3037,
+      "ema200": 260.0373,
+      "relative_volume": 0.8048,
+      "turnover_crore": 0.473,
+      "trend_score": 0,
+      "direction": "red",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 226.9229,
+      "stop_reference": 215.8457,
+      "target_1_reference": 243.5388,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 6.3633,
+        "forward_pe": null,
+        "pb": 0.1631,
+        "roe": 0.0286,
+        "debt_to_equity": 39.675,
+        "revenue_growth": 0.148,
+        "free_cashflow": -2986245888.0,
+        "beta": 0.391
+      },
+      "fundamentals_asof": "2026-11-27T19:41:27+05:30"
     },
     {
       "symbol": "ORBTEXP",
@@ -42396,39 +42456,6 @@
       "last_checked_at_ist": "2026-12-16T21:04:43+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
-    },
-    {
-      "symbol": "ZUARI",
-      "company": "Zuari Agro Chemicals Limited",
-      "close": 183.3,
-      "daily_change_pct": -1.9314,
-      "return_20d_pct": -5.9518,
-      "alpha_20d_pct": -8.4121,
-      "rsi14": 43.1204,
-      "atr14": 5.6379,
-      "ema20": 186.0577,
-      "ema50": 194.0621,
-      "ema200": 220.241,
-      "relative_volume": 0.4857,
-      "turnover_crore": 0.4072,
-      "trend_score": 0,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 185.36,
-      "stop_reference": 176.9031,
-      "target_1_reference": 198.0453,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {
-        "pe": 4.5381,
-        "forward_pe": 42.7744,
-        "pb": 0.3081,
-        "roe": 0.0677,
-        "debt_to_equity": 27.537,
-        "revenue_growth": -0.72,
-        "free_cashflow": 2464427520.0,
-        "beta": 0.002
-      },
-      "fundamentals_asof": "2026-11-18T18:50:27+05:30"
     },
     {
       "symbol": "IGARASHI",
@@ -43221,39 +43248,6 @@
       "last_checked_at_ist": "2026-12-17T22:40:20+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
-    },
-    {
-      "symbol": "ZUARIIND",
-      "company": "ZUARI INDUSTRIES LIMITED",
-      "close": 231.91,
-      "daily_change_pct": -1.4365,
-      "return_20d_pct": -8.2562,
-      "alpha_20d_pct": -10.7165,
-      "rsi14": 42.5213,
-      "atr14": 7.7365,
-      "ema20": 236.536,
-      "ema50": 244.9183,
-      "ema200": 260.8349,
-      "relative_volume": 0.5252,
-      "turnover_crore": 0.3634,
-      "trend_score": 0,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 237.0832,
-      "stop_reference": 225.4785,
-      "target_1_reference": 254.4903,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {
-        "pe": 6.3633,
-        "forward_pe": null,
-        "pb": 0.1631,
-        "roe": 0.0286,
-        "debt_to_equity": 39.675,
-        "revenue_growth": 0.148,
-        "free_cashflow": -2986245888.0,
-        "beta": 0.391
-      },
-      "fundamentals_asof": "2026-11-27T19:41:27+05:30"
     },
     {
       "symbol": "PRADPME",
@@ -44092,30 +44086,6 @@
       "stop_reference": 30.2143,
       "target_1_reference": 37.6943,
       "last_checked_at_ist": "2026-12-17T20:48:37+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
-      "symbol": "ZFSTEERING",
-      "company": "ZF Steering Gear (India) Limited",
-      "close": 721.5,
-      "daily_change_pct": -0.0208,
-      "return_20d_pct": -7.1727,
-      "alpha_20d_pct": -9.6331,
-      "rsi14": 41.4062,
-      "atr14": 34.369,
-      "ema20": 740.0229,
-      "ema50": 729.8325,
-      "ema200": null,
-      "relative_volume": 2.4123,
-      "turnover_crore": 0.311,
-      "trend_score": 33,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 751.2495,
-      "stop_reference": 699.696,
-      "target_1_reference": 828.5798,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -45296,30 +45266,6 @@
       "fundamentals_asof": null
     },
     {
-      "symbol": "YUKEN",
-      "company": "Yuken India Limited",
-      "close": 1012.6,
-      "daily_change_pct": 0.3568,
-      "return_20d_pct": -9.7504,
-      "alpha_20d_pct": -12.2108,
-      "rsi14": 41.4327,
-      "atr14": 54.1826,
-      "ema20": 1048.2061,
-      "ema50": 1055.066,
-      "ema200": 930.3173,
-      "relative_volume": 0.1989,
-      "turnover_crore": 0.2607,
-      "trend_score": 0,
-      "direction": "green",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 1052.1,
-      "stop_reference": 970.8262,
-      "target_1_reference": 1174.0108,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
       "symbol": "STERTOOLS",
       "company": "Sterling Tools Limited",
       "close": 189.57,
@@ -46060,6 +46006,30 @@
       "stop_reference": 13.0313,
       "target_1_reference": 15.4229,
       "last_checked_at_ist": "2026-12-12T07:19:34+05:30",
+      "fundamentals": {},
+      "fundamentals_asof": null
+    },
+    {
+      "symbol": "XCHANGING",
+      "company": "Xchanging Solutions Limited",
+      "close": 58.75,
+      "daily_change_pct": 1.1014,
+      "return_20d_pct": 1.5733,
+      "alpha_20d_pct": 0.7336,
+      "rsi14": 52.8375,
+      "atr14": 2.5187,
+      "ema20": 58.0099,
+      "ema50": 58.436,
+      "ema200": 62.3357,
+      "relative_volume": 0.5523,
+      "turnover_crore": 0.2305,
+      "trend_score": 66,
+      "direction": "green",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 59.5188,
+      "stop_reference": 55.7408,
+      "target_1_reference": 65.1858,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -46948,6 +46918,30 @@
       "stop_reference": 2782.3287,
       "target_1_reference": 3077.7303,
       "last_checked_at_ist": "2026-12-15T09:26:36+05:30",
+      "fundamentals": {},
+      "fundamentals_asof": null
+    },
+    {
+      "symbol": "XELPMOC",
+      "company": "Xelpmoc Design And Tech Limited",
+      "close": 74.66,
+      "daily_change_pct": -1.8019,
+      "return_20d_pct": -6.9773,
+      "alpha_20d_pct": -7.817,
+      "rsi14": 38.6124,
+      "atr14": 4.0707,
+      "ema20": 79.3899,
+      "ema50": 80.73,
+      "ema200": 91.1604,
+      "relative_volume": 3.0975,
+      "turnover_crore": 0.1921,
+      "trend_score": 16,
+      "direction": "red",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 76.1821,
+      "stop_reference": 70.0759,
+      "target_1_reference": 85.3412,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -47989,12 +47983,12 @@
       "close": 66.59,
       "daily_change_pct": -0.952,
       "return_20d_pct": -14.977,
-      "alpha_20d_pct": -16.6906,
+      "alpha_20d_pct": -15.8167,
       "rsi14": 47.7424,
       "atr14": 4.4625,
       "ema20": 67.6462,
       "ema50": 66.6218,
-      "ema200": 67.9064,
+      "ema200": 67.915,
       "relative_volume": 0.2595,
       "turnover_crore": 0.1599,
       "trend_score": 16,
@@ -48003,7 +47997,7 @@
       "entry_reference": 68.5268,
       "stop_reference": 61.833,
       "target_1_reference": 78.5675,
-      "last_checked_at_ist": "2026-12-17T16:41:53+05:30",
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -49256,30 +49250,6 @@
       "fundamentals_asof": null
     },
     {
-      "symbol": "ZODIAC",
-      "company": "Zodiac Energy Limited",
-      "close": 188.15,
-      "daily_change_pct": -0.9945,
-      "return_20d_pct": -13.6094,
-      "alpha_20d_pct": -16.0698,
-      "rsi14": 35.1845,
-      "atr14": 9.0167,
-      "ema20": 196.7858,
-      "ema50": 205.8252,
-      "ema200": 241.9867,
-      "relative_volume": 0.6195,
-      "turnover_crore": 0.132,
-      "trend_score": 0,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 194.3379,
-      "stop_reference": 180.8128,
-      "target_1_reference": 214.6255,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
       "symbol": "VISHWARAJ",
       "company": "Vishwaraj Sugar Industries Limited",
       "close": 4.29,
@@ -49525,30 +49495,6 @@
       "stop_reference": 35.8571,
       "target_1_reference": 40.6528,
       "last_checked_at_ist": "2026-12-15T09:26:36+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
-      "symbol": "XTGLOBAL",
-      "company": "Xtglobal Infotech Limited",
-      "close": 27.7,
-      "daily_change_pct": -1.0007,
-      "return_20d_pct": -4.7455,
-      "alpha_20d_pct": -6.5844,
-      "rsi14": 45.2231,
-      "atr14": 1.4613,
-      "ema20": 28.2981,
-      "ema50": 28.2834,
-      "ema200": 29.9581,
-      "relative_volume": 0.6156,
-      "turnover_crore": 0.1232,
-      "trend_score": 16,
-      "direction": "red",
-      "last_price_bar": "2026-12-10 00:00:00",
-      "entry_reference": 28.8175,
-      "stop_reference": 26.6256,
-      "target_1_reference": 32.1054,
-      "last_checked_at_ist": "2026-12-12T06:12:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -49861,6 +49807,30 @@
       "stop_reference": 545.9757,
       "target_1_reference": 637.0678,
       "last_checked_at_ist": "2026-12-17T22:40:20+05:30",
+      "fundamentals": {},
+      "fundamentals_asof": null
+    },
+    {
+      "symbol": "ZODIAC",
+      "company": "Zodiac Energy Limited",
+      "close": 184.91,
+      "daily_change_pct": -1.0118,
+      "return_20d_pct": -11.3822,
+      "alpha_20d_pct": -12.2219,
+      "rsi14": 32.0696,
+      "atr14": 8.148,
+      "ema20": 192.8067,
+      "ema50": 202.3694,
+      "ema200": 238.2935,
+      "relative_volume": 0.671,
+      "turnover_crore": 0.116,
+      "trend_score": 0,
+      "direction": "red",
+      "last_price_bar": "2026-12-18 00:00:00",
+      "entry_reference": 190.1295,
+      "stop_reference": 177.9075,
+      "target_1_reference": 208.4626,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -50293,6 +50263,30 @@
       "stop_reference": 82.0839,
       "target_1_reference": 94.8091,
       "last_checked_at_ist": "2026-12-18T15:47:48+05:30",
+      "fundamentals": {},
+      "fundamentals_asof": null
+    },
+    {
+      "symbol": "XTGLOBAL",
+      "company": "Xtglobal Infotech Limited",
+      "close": 27.68,
+      "daily_change_pct": 1.0957,
+      "return_20d_pct": -3.6882,
+      "alpha_20d_pct": -4.528,
+      "rsi14": 46.5788,
+      "atr14": 1.3402,
+      "ema20": 28.063,
+      "ema50": 28.179,
+      "ema200": 29.7583,
+      "relative_volume": 0.5642,
+      "turnover_crore": 0.106,
+      "trend_score": 0,
+      "direction": "green",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 27.8556,
+      "stop_reference": 25.8452,
+      "target_1_reference": 30.8712,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -52193,30 +52187,6 @@
       "fundamentals_asof": null
     },
     {
-      "symbol": "YOGI",
-      "company": "Yogi Limited",
-      "close": 154.53,
-      "daily_change_pct": -2.221,
-      "return_20d_pct": -2.8724,
-      "alpha_20d_pct": -5.3328,
-      "rsi14": 44.2741,
-      "atr14": 7.2369,
-      "ema20": 159.7491,
-      "ema50": 159.3661,
-      "ema200": null,
-      "relative_volume": 9.448,
-      "turnover_crore": 0.073,
-      "trend_score": 33,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 159.819,
-      "stop_reference": 148.9636,
-      "target_1_reference": 176.102,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
       "symbol": "AIRAN",
       "company": "Airan Limited",
       "close": 13.05,
@@ -52333,30 +52303,6 @@
       "stop_reference": 163.7748,
       "target_1_reference": 193.7649,
       "last_checked_at_ist": "2026-12-15T09:26:36+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
-      "symbol": "ZEELEARN",
-      "company": "Zee Learn Limited",
-      "close": 5.78,
-      "daily_change_pct": -0.8576,
-      "return_20d_pct": -7.3718,
-      "alpha_20d_pct": -9.8321,
-      "rsi14": 43.5826,
-      "atr14": 0.2605,
-      "ema20": 5.8851,
-      "ema50": 6.0982,
-      "ema200": 6.6677,
-      "relative_volume": 0.6688,
-      "turnover_crore": 0.0717,
-      "trend_score": 0,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 5.8617,
-      "stop_reference": 5.471,
-      "target_1_reference": 6.4477,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -53110,6 +53056,30 @@
       "stop_reference": 25.1157,
       "target_1_reference": 29.9365,
       "last_checked_at_ist": "2026-12-17T12:56:28+05:30",
+      "fundamentals": {},
+      "fundamentals_asof": null
+    },
+    {
+      "symbol": "ZEELEARN",
+      "company": "Zee Learn Limited",
+      "close": 5.71,
+      "daily_change_pct": 0.0,
+      "return_20d_pct": -4.8333,
+      "alpha_20d_pct": -5.6731,
+      "rsi14": 40.8706,
+      "atr14": 0.2352,
+      "ema20": 5.8363,
+      "ema50": 6.0451,
+      "ema200": 6.596,
+      "relative_volume": 0.742,
+      "turnover_crore": 0.0634,
+      "trend_score": 0,
+      "direction": "flat",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 5.7916,
+      "stop_reference": 5.4388,
+      "target_1_reference": 6.3207,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -54502,6 +54472,30 @@
       "stop_reference": 29.1767,
       "target_1_reference": 34.7166,
       "last_checked_at_ist": "2026-12-18T15:47:48+05:30",
+      "fundamentals": {},
+      "fundamentals_asof": null
+    },
+    {
+      "symbol": "ZFSTEERING",
+      "company": "ZF Steering Gear (India) Limited",
+      "close": 739.8,
+      "daily_change_pct": -0.997,
+      "return_20d_pct": -4.4988,
+      "alpha_20d_pct": -5.3385,
+      "rsi14": 50.0931,
+      "atr14": 34.0523,
+      "ema20": 740.6147,
+      "ema50": 731.5788,
+      "ema200": null,
+      "relative_volume": 0.3175,
+      "turnover_crore": 0.0445,
+      "trend_score": 50,
+      "direction": "red",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 752.3517,
+      "stop_reference": 701.2732,
+      "target_1_reference": 828.9694,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -56090,6 +56084,30 @@
       "fundamentals_asof": null
     },
     {
+      "symbol": "ZENITHSTL",
+      "company": "Zenith Steel Pipes & Industries Limited",
+      "close": 4.56,
+      "daily_change_pct": -0.8696,
+      "return_20d_pct": -5.1975,
+      "alpha_20d_pct": -6.0372,
+      "rsi14": 30.3308,
+      "atr14": 0.2098,
+      "ema20": 4.7466,
+      "ema50": 4.91,
+      "ema200": 5.4835,
+      "relative_volume": 1.8449,
+      "turnover_crore": 0.0319,
+      "trend_score": 16,
+      "direction": "red",
+      "last_price_bar": "2026-12-18 00:00:00",
+      "entry_reference": 4.6593,
+      "stop_reference": 4.3446,
+      "target_1_reference": 5.1313,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {},
+      "fundamentals_asof": null
+    },
+    {
       "symbol": "ABANSENT",
       "company": "Abans Enterprises Limited",
       "close": 26.77,
@@ -56448,6 +56466,39 @@
       "last_checked_at_ist": "2026-12-18T19:42:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
+    },
+    {
+      "symbol": "ZSARACOM",
+      "company": "Saraswati Commercial India Limited",
+      "close": 9000.0,
+      "daily_change_pct": -0.5525,
+      "return_20d_pct": -10.4834,
+      "alpha_20d_pct": -11.3231,
+      "rsi14": 39.0098,
+      "atr14": 317.1568,
+      "ema20": 9337.4798,
+      "ema50": 9716.4782,
+      "ema200": null,
+      "relative_volume": 0.9792,
+      "turnover_crore": 0.0297,
+      "trend_score": 0,
+      "direction": "red",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 9069.102,
+      "stop_reference": 8593.3668,
+      "target_1_reference": 9782.7048,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
+      "fundamentals": {
+        "pe": 8.7555,
+        "forward_pe": null,
+        "pb": 0.8967,
+        "roe": 0.1081,
+        "debt_to_equity": 0.002,
+        "revenue_growth": -0.122,
+        "free_cashflow": 752889728.0,
+        "beta": 0.05
+      },
+      "fundamentals_asof": "2026-11-18T18:50:27+05:30"
     },
     {
       "symbol": "MARALOVER",
@@ -57646,30 +57697,6 @@
       "stop_reference": 16.1376,
       "target_1_reference": 19.8816,
       "last_checked_at_ist": "2026-12-18T19:42:25+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
-      "symbol": "XELPMOC",
-      "company": "Xelpmoc Design And Tech Limited",
-      "close": 79.36,
-      "daily_change_pct": -1.035,
-      "return_20d_pct": -7.0617,
-      "alpha_20d_pct": -8.9005,
-      "rsi14": 46.9636,
-      "atr14": 4.2506,
-      "ema20": 80.714,
-      "ema50": 81.4453,
-      "ema200": 92.2361,
-      "relative_volume": 0.3538,
-      "turnover_crore": 0.0219,
-      "trend_score": 0,
-      "direction": "red",
-      "last_price_bar": "2026-12-10 00:00:00",
-      "entry_reference": 80.661,
-      "stop_reference": 74.2851,
-      "target_1_reference": 90.2249,
-      "last_checked_at_ist": "2026-12-12T06:12:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -59546,30 +59573,6 @@
       "fundamentals_asof": null
     },
     {
-      "symbol": "ZODIACLOTH",
-      "company": "Zodiac Clothing Company Limited",
-      "close": 66.25,
-      "daily_change_pct": -3.6223,
-      "return_20d_pct": 0.3788,
-      "alpha_20d_pct": -2.0816,
-      "rsi14": 50.2064,
-      "atr14": 2.848,
-      "ema20": 66.3494,
-      "ema50": 66.7528,
-      "ema200": 72.7721,
-      "relative_volume": 0.6446,
-      "turnover_crore": 0.0145,
-      "trend_score": 33,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 68.2362,
-      "stop_reference": 63.9642,
-      "target_1_reference": 74.6442,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
       "symbol": "ASTRON",
       "company": "Astron Paper & Board Mill Limited",
       "close": 2.28,
@@ -59998,6 +60001,30 @@
       "stop_reference": 60.1428,
       "target_1_reference": 75.1158,
       "last_checked_at_ist": "2026-12-17T12:56:28+05:30",
+      "fundamentals": {},
+      "fundamentals_asof": null
+    },
+    {
+      "symbol": "ZODIACLOTH",
+      "company": "Zodiac Clothing Company Limited",
+      "close": 64.5,
+      "daily_change_pct": -1.5718,
+      "return_20d_pct": 2.0731,
+      "alpha_20d_pct": 1.2334,
+      "rsi14": 43.8675,
+      "atr14": 2.8253,
+      "ema20": 66.0843,
+      "ema50": 66.5826,
+      "ema200": 72.3352,
+      "relative_volume": 0.6394,
+      "turnover_crore": 0.0125,
+      "trend_score": 16,
+      "direction": "red",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 66.3124,
+      "stop_reference": 62.0745,
+      "target_1_reference": 72.6692,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -60794,30 +60821,6 @@
       "fundamentals_asof": null
     },
     {
-      "symbol": "ZENITHSTL",
-      "company": "Zenith Steel Pipes & Industries Limited",
-      "close": 4.78,
-      "daily_change_pct": -0.8299,
-      "return_20d_pct": -3.4343,
-      "alpha_20d_pct": -5.8947,
-      "rsi14": 43.3313,
-      "atr14": 0.2169,
-      "ema20": 4.8261,
-      "ema50": 4.9725,
-      "ema200": 5.5415,
-      "relative_volume": 0.6051,
-      "turnover_crore": 0.0101,
-      "trend_score": 0,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 4.9399,
-      "stop_reference": 4.6145,
-      "target_1_reference": 5.4279,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
       "symbol": "MITCON",
       "company": "MITCON Consultancy & Engineering Services Limited",
       "close": 76.96,
@@ -61248,39 +61251,6 @@
       "last_checked_at_ist": "2026-12-18T22:11:09+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
-    },
-    {
-      "symbol": "ZSARACOM",
-      "company": "Saraswati Commercial India Limited",
-      "close": 9289.0,
-      "daily_change_pct": 2.0881,
-      "return_20d_pct": -6.1717,
-      "alpha_20d_pct": -8.6321,
-      "rsi14": 42.7686,
-      "atr14": 363.7068,
-      "ema20": 9471.3157,
-      "ema50": 9829.1377,
-      "ema200": null,
-      "relative_volume": 0.2456,
-      "turnover_crore": 0.0084,
-      "trend_score": 0,
-      "direction": "green",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 9368.7,
-      "stop_reference": 8823.1398,
-      "target_1_reference": 10187.0403,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {
-        "pe": 8.7555,
-        "forward_pe": null,
-        "pb": 0.8967,
-        "roe": 0.1081,
-        "debt_to_equity": 0.002,
-        "revenue_growth": -0.122,
-        "free_cashflow": 752889728.0,
-        "beta": 0.05
-      },
-      "fundamentals_asof": "2026-11-18T18:50:27+05:30"
     },
     {
       "symbol": "VIVOBIOT",
@@ -61975,6 +61945,30 @@
       "stop_reference": 768.137,
       "target_1_reference": 874.3396,
       "last_checked_at_ist": "2026-12-17T20:01:23+05:30",
+      "fundamentals": {},
+      "fundamentals_asof": null
+    },
+    {
+      "symbol": "YOGI",
+      "company": "Yogi Limited",
+      "close": 152.19,
+      "daily_change_pct": 0.7814,
+      "return_20d_pct": -5.472,
+      "alpha_20d_pct": -6.3118,
+      "rsi14": 43.0034,
+      "atr14": 7.393,
+      "ema20": 157.6638,
+      "ema50": 158.5011,
+      "ema200": null,
+      "relative_volume": 0.5952,
+      "turnover_crore": 0.0072,
+      "trend_score": 0,
+      "direction": "green",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 158.2158,
+      "stop_reference": 147.1263,
+      "target_1_reference": 174.85,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -65003,30 +64997,6 @@
       "fundamentals_asof": null
     },
     {
-      "symbol": "ZENITHEXPO",
-      "company": "Zenith Exports Limited",
-      "close": 157.84,
-      "daily_change_pct": -1.3192,
-      "return_20d_pct": -11.8459,
-      "alpha_20d_pct": -14.3062,
-      "rsi14": 34.1815,
-      "atr14": 8.8364,
-      "ema20": 170.7502,
-      "ema50": 179.5688,
-      "ema200": 197.7411,
-      "relative_volume": 0.145,
-      "turnover_crore": 0.0012,
-      "trend_score": 0,
-      "direction": "red",
-      "last_price_bar": "2026-12-11 00:00:00",
-      "entry_reference": 160.2899,
-      "stop_reference": 147.0353,
-      "target_1_reference": 180.1719,
-      "last_checked_at_ist": "2026-12-12T21:12:13+05:30",
-      "fundamentals": {},
-      "fundamentals_asof": null
-    },
-    {
       "symbol": "INDPRUD",
       "company": "Industrial & Prudential Investment Company Limited",
       "close": 6061.0,
@@ -65719,6 +65689,30 @@
       "stop_reference": 111.7852,
       "target_1_reference": 133.3731,
       "last_checked_at_ist": "2026-12-15T09:26:36+05:30",
+      "fundamentals": {},
+      "fundamentals_asof": null
+    },
+    {
+      "symbol": "ZENITHEXPO",
+      "company": "Zenith Exports Limited",
+      "close": 179.18,
+      "daily_change_pct": 7.8488,
+      "return_20d_pct": 1.7375,
+      "alpha_20d_pct": 0.8977,
+      "rsi14": 54.9015,
+      "atr14": 10.2389,
+      "ema20": 170.5783,
+      "ema50": 178.1281,
+      "ema200": 195.6105,
+      "relative_volume": 0.021,
+      "turnover_crore": 0.0003,
+      "trend_score": 66,
+      "direction": "green",
+      "last_price_bar": "2026-12-17 00:00:00",
+      "entry_reference": 180.3099,
+      "stop_reference": 164.9516,
+      "target_1_reference": 203.3473,
+      "last_checked_at_ist": "2026-12-19T12:03:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -66541,114 +66535,31 @@
   ],
   "intraday_timeline": [
     {
-      "snapshot_at_ist": "2026-12-18T12:20:14+05:30",
-      "fresh_green": 56,
-      "fresh_red": 68,
-      "uptrend_count": 31,
-      "indices": {
-        "^NSEI": 25729.6504,
-        "^GSPC": 7196.6001,
-        "BZ=F": 87.48,
-        "GC=F": 3690.3999,
-        "SI=F": 42.85,
-        "INR=X": 92.33
-      }
-    },
-    {
-      "snapshot_at_ist": "2026-12-18T15:47:48+05:30",
-      "fresh_green": 61,
-      "fresh_red": 60,
-      "uptrend_count": 42,
+      "snapshot_at_ist": "2026-12-19T12:03:25+05:30",
+      "fresh_green": 13,
+      "fresh_red": 18,
+      "uptrend_count": 10,
       "indices": {
         "^NSEI": 25728.5508,
-        "^GSPC": 7196.6001,
-        "BZ=F": 87.22,
-        "GC=F": 3665.6001,
-        "SI=F": 42.665
-      }
-    },
-    {
-      "snapshot_at_ist": "2026-12-18T16:14:32+05:30",
-      "fresh_green": 53,
-      "fresh_red": 66,
-      "uptrend_count": 37,
-      "indices": {
-        "^NSEI": 25728.5508,
-        "^GSPC": 7196.6001,
-        "BZ=F": 87.12,
-        "GC=F": 3663.2,
-        "SI=F": 42.675,
+        "^GSPC": 7301.3301,
+        "BZ=F": 90.02,
+        "GC=F": 3677.8999,
+        "SI=F": 42.746,
         "INR=X": 92.31
-      }
-    },
-    {
-      "snapshot_at_ist": "2026-12-18T19:42:25+05:30",
-      "fresh_green": 60,
-      "fresh_red": 62,
-      "uptrend_count": 33,
-      "indices": {
-        "^NSEI": 25728.5508,
-        "^GSPC": 7196.6001,
-        "BZ=F": 88.15,
-        "GC=F": 3653.8,
-        "SI=F": 42.415,
-        "INR=X": 92.295
-      }
-    },
-    {
-      "snapshot_at_ist": "2026-12-18T20:45:31+05:30",
-      "fresh_green": 59,
-      "fresh_red": 58,
-      "uptrend_count": 34,
-      "indices": {
-        "^NSEI": 25728.5508,
-        "^GSPC": 7226.6299,
-        "BZ=F": 88.16,
-        "GC=F": 3647.3,
-        "SI=F": 42.475,
-        "INR=X": 92.295
-      }
-    },
-    {
-      "snapshot_at_ist": "2026-12-18T21:30:28+05:30",
-      "fresh_green": 43,
-      "fresh_red": 76,
-      "uptrend_count": 22,
-      "indices": {
-        "^NSEI": 25728.5508,
-        "^GSPC": 7279.6201,
-        "BZ=F": 88.38,
-        "GC=F": 3651.8,
-        "SI=F": 42.56,
-        "INR=X": 92.295
-      }
-    },
-    {
-      "snapshot_at_ist": "2026-12-18T22:11:09+05:30",
-      "fresh_green": 64,
-      "fresh_red": 57,
-      "uptrend_count": 45,
-      "indices": {
-        "^NSEI": 25728.5508,
-        "^GSPC": 7301.79,
-        "BZ=F": 87.89,
-        "GC=F": 3665.8999,
-        "SI=F": 42.88,
-        "INR=X": 92.295
       }
     }
   ],
   "day_review": {
-    "first_observation_ist": "2026-12-18T12:20:14+05:30",
-    "last_observation_ist": "2026-12-18T22:11:09+05:30",
-    "nifty_change_since_first_snapshot_pct": -0.0043,
+    "first_observation_ist": "2026-12-19T12:03:25+05:30",
+    "last_observation_ist": "2026-12-19T12:03:25+05:30",
+    "nifty_change_since_first_snapshot_pct": 0.0,
     "first_snapshot_breadth": {
-      "green": 56,
-      "red": 68
+      "green": 13,
+      "red": 18
     },
     "last_snapshot_breadth": {
-      "green": 64,
-      "red": 57
+      "green": 13,
+      "red": 18
     },
     "interpretation": "Mixed breadth: look for confirmation rather than a directional bet.",
     "warning": "Breadth totals reflect rotating stock batches; changes across batches are NOT an apples-to-apples measure of NSE market breadth."
