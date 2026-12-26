@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-25T23:05:52+05:30",
-  "market_date_ist": "2026-12-25",
+  "generated_at_ist": "2026-12-26T12:57:25+05:30",
+  "market_date_ist": "2026-12-26",
   "source": "Yahoo Finance unofficial feed; may be delayed, rate-limited or unavailable",
   "universe_source": "https://archives.nseindia.com/content/equities/EQUITY_L.csv",
   "directory_count": 2663,
@@ -36,18 +36,48 @@
     "INR=X": {
       "close": 92.93,
       "daily_change_pct": 0.0872,
-      "last_price_bar": "2026-12-25 00:00:00"
+      "last_price_bar": "2026-12-26 00:00:00"
     }
   },
   "summary": {
-    "fresh_green": 47,
+    "fresh_green": 48,
     "fresh_red": 71,
-    "fresh_flat_or_unavailable": 7,
-    "uptrend_count": 22,
-    "next_session_scenario": "Conditional defensive bias: more fresh stocks falling than rising. Watch for volatility next session.",
+    "fresh_flat_or_unavailable": 6,
+    "uptrend_count": 31,
+    "next_session_scenario": "Mixed breadth: look for confirmation rather than a directional bet.",
     "warning": "Scenario derived from available daily returns, not trained news prediction."
   },
   "news": [
+    {
+      "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
+      "published": "Sat, 26 Dec 2026 12:30:41 +0530",
+      "source": "Economic Times Markets"
+    },
+    {
+      "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+      "published": "Sat, 26 Dec 2026 10:22:06 +0530",
+      "source": "Economic Times Markets"
+    },
+    {
+      "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+      "published": "Sat, 26 Dec 2026 09:50:11 +0530",
+      "source": "Economic Times Markets"
+    },
+    {
+      "title": "EM stocks, currencies gain as US-China trade truce extended",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
+      "published": "Sat, 26 Dec 2026 08:38:11 +0530",
+      "source": "Economic Times Markets"
+    },
+    {
+      "title": "A year of market shocks leaves Wall Street split on 2027 trades",
+      "url": "https://economictimes.indiatimes.com/markets/rssfeeds/Lu Wang",
+      "published": "Sat, 26 Dec 2026 08:29:32 +0530",
+      "source": "Economic Times Markets"
+    },
     {
       "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
@@ -64,6 +94,12 @@
       "title": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
       "published": "Fri, 25 Dec 2026 11:22:47 +0530",
+      "source": "Economic Times Markets"
+    },
+    {
+      "title": "India's retail sector is chasing 10% growth in 2027, but shoppers may have other plans",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indias-retail-sector-is-chasing-10-growth-in-2027-but-shoppers-may-have-other-plans/articleshow/137052560.cms",
+      "published": "Fri, 25 Dec 2026 10:33:53 +0530",
       "source": "Economic Times Markets"
     },
     {
@@ -253,40 +289,70 @@
       "source": "Economic Times Markets"
     },
     {
-      "title": "Stock Market Highlights: Sensex settles 786 pts lower post CAS, Nifty below 25,300; TechM, BEL drop 3% each",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
-      "published": "Thu, 24 Dec 2026 06:57:02 +0530",
-      "source": "Economic Times Markets"
+      "title": "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week",
+      "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html",
+      "published": "Sat, 26 Dec 2026 12:27:07 +0530",
+      "source": "Mint Markets"
     },
     {
-      "title": "Battered Bitcoin braces for $9 billion Christmas expiry",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/battered-bitcoin-braces-for-9-billion-christmas-expiry/articleshow/137000234.cms",
-      "published": "Thu, 24 Dec 2026 06:49:37 +0530",
-      "source": "Economic Times Markets"
+      "title": "717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happened",
+      "url": "https://www.livemint.com/market/stock-market-news/717-rally-in-5-yrs-karur-vysya-bank-stock-in-focus-due-mobile-banking-app-services-news-heres-what-happened-11798262889483.html",
+      "published": "Sat, 26 Dec 2026 11:35:10 +0530",
+      "source": "Mint Markets"
     },
     {
-      "title": "Global Market Today: Asian stocks gain on tech rebound, trade truce",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms",
-      "published": "Thu, 24 Dec 2026 06:19:50 +0530",
-      "source": "Economic Times Markets"
+      "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
+      "url": "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html",
+      "published": "Sat, 26 Dec 2026 11:21:55 +0530",
+      "source": "Mint Markets"
     },
     {
-      "title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
-      "published": "Thu, 24 Dec 2026 02:36:28 +0530",
-      "source": "Economic Times Markets"
+      "title": "Can Greg Abel recreate Buffett's market-bottom signal? What Berkshire's $357 billion cash pile tells investors",
+      "url": "https://www.livemint.com/market/stock-market-news/can-greg-abel-recreate-buffetts-market-bottom-signal-what-berkshires-357-billion-cash-pile-tells-investors-11798258116779.html",
+      "published": "Sat, 26 Dec 2026 10:49:46 +0530",
+      "source": "Mint Markets"
     },
     {
-      "title": "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
-      "published": "Wed, 23 Dec 2026 21:52:09 +0530",
-      "source": "Economic Times Markets"
+      "title": "Upcoming IPOs next week, Dec 28-Jan 1 : 5 new issues to open, 9 listing- Check price band, issue size, and other details",
+      "url": "https://www.livemint.com/market/ipo/upcoming-ipos-next-week-dec-28-jan-1-5-new-issues-to-open-9-listing-check-price-band-issue-size-and-other-details-11798259195052.html",
+      "published": "Sat, 26 Dec 2026 10:32:58 +0530",
+      "source": "Mint Markets"
     },
     {
-      "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
-      "published": "Wed, 23 Dec 2026 20:52:34 +0530",
-      "source": "Economic Times Markets"
+      "title": "Stocks to buy under  ₹200: Mehul Kothari of Anand Rathi recommends three shares — PNB, Samvardhana Motherson, Sintercom",
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html",
+      "published": "Sat, 26 Dec 2026 09:57:13 +0530",
+      "source": "Mint Markets"
+    },
+    {
+      "title": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
+      "url": "https://www.livemint.com/market/commodities/gold-outlook-2027-wall-street-sees-20-rebound-why-goldman-sachs-ubs-bofa-expect-prices-to-hit-5000-11798254824669.html",
+      "published": "Sat, 26 Dec 2026 09:18:09 +0530",
+      "source": "Mint Markets"
+    },
+    {
+      "title": "US Markets: Could slowing down AI make Anthropic billions? Why its 2027 safety bet could be a major business opportunity",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-could-slowing-down-ai-make-anthropic-billions-why-its-2027-safety-bet-could-be-a-major-business-opportunity-11798251440932.html",
+      "published": "Sat, 26 Dec 2026 08:41:16 +0530",
+      "source": "Mint Markets"
+    },
+    {
+      "title": "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-michael-burry-dumps-nvidia-for-broadcom-in-2027-why-jpmorgan-bernstein-and-jefferies-see-upside-11798248141171.html",
+      "published": "Sat, 26 Dec 2026 07:29:53 +0530",
+      "source": "Mint Markets"
+    },
+    {
+      "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html",
+      "published": "Sat, 26 Dec 2026 06:30:19 +0530",
+      "source": "Mint Markets"
+    },
+    {
+      "title": "The near 94,000-crore cushion to India's FPI sell-off",
+      "url": "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html",
+      "published": "Sat, 26 Dec 2026 06:00:19 +0530",
+      "source": "Mint Markets"
     },
     {
       "title": "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
@@ -401,96 +467,22 @@
       "url": "https://www.livemint.com/market/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow-11798177918086.html",
       "published": "Fri, 25 Dec 2026 11:21:57 +0530",
       "source": "Mint Markets"
-    },
-    {
-      "title": "US Markets: Christmas Stock market holiday today or not? Check NYSE, Nasdaq official calendar - know schedule",
-      "url": "https://www.livemint.com/market/stock-market-news/us-markets-christmas-stock-market-holiday-today-or-not-check-nyse-nasdaq-official-calendar-know-schedule-11798174015724.html",
-      "published": "Fri, 25 Dec 2026 11:20:23 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank — experts see up to 20% gain in 2027",
-      "url": "https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html",
-      "published": "Fri, 25 Dec 2026 11:08:37 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details",
-      "url": "https://www.livemint.com/market/stock-market-news/rvnl-vs-irfc-vs-railtel-vs-irctc-which-railway-psu-delivered-better-dividend-in-2026-cash-payout-yield-other-details-11798171067686.html",
-      "published": "Fri, 25 Dec 2026 10:32:26 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "Gold rate down nearly 30% from record high: Experts unveil investment strategy for 2027",
-      "url": "https://www.livemint.com/market/stock-market-news/mcx-gold-rate-today-in-india-down-nearly-30-from-record-high-experts-unveil-this-strategy-for-investors-in-2027-11798172483868.html",
-      "published": "Fri, 25 Dec 2026 10:14:11 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "Xerox stock rises over 110%: How surge in cyberattacks is helping 120-year-old printing company",
-      "url": "https://www.livemint.com/market/xerox-stock-rises-over-110-how-surge-in-cyberattacks-is-helping-120-year-old-printing-company-11798170185497.html",
-      "published": "Fri, 25 Dec 2026 09:25:36 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "Dividend, buyback, stock split next week: Vedanta Aluminium, Indian Oil, RVNL among 8 stocks to watch | Record dates",
-      "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-stock-split-next-week-vedanta-aluminium-indian-oil-rvnl-among-8-stocks-to-watch-record-dates-11798170094167.html",
-      "published": "Fri, 25 Dec 2026 09:22:50 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027;  check target prices",
-      "url": "https://www.livemint.com/market/stock-market-news/gail-pnb-hal-best-psu-stocks-to-buy-before-budget-in-2027-check-target-prices-11798167763681.html",
-      "published": "Fri, 25 Dec 2026 08:43:27 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "US markets today: USA Rare Earth to MP Materials—why rare earth stocks are rising amid Santa rally? Explained",
-      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-usa-rare-earth-to-mp-materials-why-rare-earth-stocks-are-rising-amid-santa-rally-explained-11798164545491.html",
-      "published": "Fri, 25 Dec 2026 08:21:53 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "Rising cyber threats put these four stocks on the radar",
-      "url": "https://www.livemint.com/market/stock-market-news/cybersecurity-stocks-india-best-cybersecurity-stocks-11798115316395.html",
-      "published": "Fri, 25 Dec 2026 08:00:20 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "Eighth pay panel is the next consumption trigger: Icra’s Aditi Nayar",
-      "url": "https://www.livemint.com/market/mark-to-market/eighth-pay-panel-is-the-next-consumption-trigger-icra-s-aditi-nayar-11798092727803.html",
-      "published": "Fri, 25 Dec 2026 08:00:17 +0530",
-      "source": "Mint Markets"
-    },
-    {
-      "title": "US markets today: Up 92% in a month! Anthropic stock hits 52-week high; why is AI stock skyrocketing? 3 reasons",
-      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-up-92-in-a-month-anthropic-stock-hits-52-week-high-why-is-ai-stock-skyrocketing-3-reasons-11798161576608.html",
-      "published": "Fri, 25 Dec 2026 07:24:55 +0530",
-      "source": "Mint Markets"
     }
   ],
   "matched_news": {
+    "RELIANCE": [
+      {
+        "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+        "published": "Sat, 26 Dec 2026 09:50:11 +0530",
+        "source": "Economic Times Markets"
+      }
+    ],
     "BOSCHLTD": [
       {
         "title": "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-3-stocks-closed-crossing-above-vwap-do-you-own-any/slideshow/137002421.cms",
         "published": "Thu, 24 Dec 2026 09:36:20 +0530",
-        "source": "Economic Times Markets"
-      }
-    ],
-    "ICICIBANK": [
-      {
-        "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank — experts see up to 20% gain in 2027",
-        "url": "https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html",
-        "published": "Fri, 25 Dec 2026 11:08:37 +0530",
-        "source": "Mint Markets"
-      }
-    ],
-    "PAYTM": [
-      {
-        "title": "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
-        "published": "Wed, 23 Dec 2026 21:52:09 +0530",
         "source": "Economic Times Markets"
       }
     ],
@@ -503,6 +495,12 @@
       }
     ],
     "ADANIPOWER": [
+      {
+        "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+        "published": "Sat, 26 Dec 2026 09:50:11 +0530",
+        "source": "Economic Times Markets"
+      },
       {
         "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
@@ -518,10 +516,10 @@
     ],
     "BEL": [
       {
-        "title": "Stock Market Highlights: Sensex settles 786 pts lower post CAS, Nifty below 25,300; TechM, BEL drop 3% each",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
-        "published": "Thu, 24 Dec 2026 06:57:02 +0530",
-        "source": "Economic Times Markets"
+        "title": "Can Greg Abel recreate Buffett's market-bottom signal? What Berkshire's $357 billion cash pile tells investors",
+        "url": "https://www.livemint.com/market/stock-market-news/can-greg-abel-recreate-buffetts-market-bottom-signal-what-berkshires-357-billion-cash-pile-tells-investors-11798258116779.html",
+        "published": "Sat, 26 Dec 2026 10:49:46 +0530",
+        "source": "Mint Markets"
       },
       {
         "title": "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
@@ -538,6 +536,12 @@
     ],
     "INFY": [
       {
+        "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+        "published": "Sat, 26 Dec 2026 10:22:06 +0530",
+        "source": "Economic Times Markets"
+      },
+      {
         "title": "Best IT stocks to buy in 2027: TCS, Infosys, HCL Tech, Coforge, others — experts suggest 10 shares for up to 16% returns",
         "url": "https://www.livemint.com/market/stock-market-news/best-it-stocks-to-buy-in-2027-tcs-infosys-hcl-tech-coforge-others-experts-suggest-10-shares-for-up-to-16-returns-11798190516810.html",
         "published": "Fri, 25 Dec 2026 16:19:48 +0530",
@@ -545,6 +549,12 @@
       }
     ],
     "ADANIENT": [
+      {
+        "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+        "published": "Sat, 26 Dec 2026 09:50:11 +0530",
+        "source": "Economic Times Markets"
+      },
       {
         "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
@@ -576,6 +586,12 @@
     ],
     "ADANIENSOL": [
       {
+        "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+        "published": "Sat, 26 Dec 2026 09:50:11 +0530",
+        "source": "Economic Times Markets"
+      },
+      {
         "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
         "published": "Fri, 25 Dec 2026 14:13:18 +0530",
@@ -588,15 +604,13 @@
         "source": "Economic Times Markets"
       }
     ],
-    "HAL": [
-      {
-        "title": "GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027;  check target prices",
-        "url": "https://www.livemint.com/market/stock-market-news/gail-pnb-hal-best-psu-stocks-to-buy-before-budget-in-2027-check-target-prices-11798167763681.html",
-        "published": "Fri, 25 Dec 2026 08:43:27 +0530",
-        "source": "Mint Markets"
-      }
-    ],
     "ADANIGREEN": [
+      {
+        "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+        "published": "Sat, 26 Dec 2026 09:50:11 +0530",
+        "source": "Economic Times Markets"
+      },
       {
         "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
@@ -626,6 +640,12 @@
     ],
     "ADANIPORTS": [
       {
+        "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+        "published": "Sat, 26 Dec 2026 09:50:11 +0530",
+        "source": "Economic Times Markets"
+      },
+      {
         "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
         "published": "Fri, 25 Dec 2026 14:13:18 +0530",
@@ -644,20 +664,6 @@
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms",
         "published": "Fri, 25 Dec 2026 10:00:21 +0530",
         "source": "Economic Times Markets"
-      },
-      {
-        "title": "RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details",
-        "url": "https://www.livemint.com/market/stock-market-news/rvnl-vs-irfc-vs-railtel-vs-irctc-which-railway-psu-delivered-better-dividend-in-2026-cash-payout-yield-other-details-11798171067686.html",
-        "published": "Fri, 25 Dec 2026 10:32:26 +0530",
-        "source": "Mint Markets"
-      }
-    ],
-    "TECHM": [
-      {
-        "title": "Stock Market Highlights: Sensex settles 786 pts lower post CAS, Nifty below 25,300; TechM, BEL drop 3% each",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
-        "published": "Thu, 24 Dec 2026 06:57:02 +0530",
-        "source": "Economic Times Markets"
       }
     ],
     "COFORGE": [
@@ -665,6 +671,14 @@
         "title": "Best IT stocks to buy in 2027: TCS, Infosys, HCL Tech, Coforge, others — experts suggest 10 shares for up to 16% returns",
         "url": "https://www.livemint.com/market/stock-market-news/best-it-stocks-to-buy-in-2027-tcs-infosys-hcl-tech-coforge-others-experts-suggest-10-shares-for-up-to-16-returns-11798190516810.html",
         "published": "Fri, 25 Dec 2026 16:19:48 +0530",
+        "source": "Mint Markets"
+      }
+    ],
+    "HCLTECH": [
+      {
+        "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
+        "url": "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html",
+        "published": "Sat, 26 Dec 2026 11:21:55 +0530",
         "source": "Mint Markets"
       }
     ],
@@ -684,27 +698,11 @@
         "source": "Mint Markets"
       }
     ],
-    "ITC": [
-      {
-        "title": "Battered Bitcoin braces for $9 billion Christmas expiry",
-        "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/battered-bitcoin-braces-for-9-billion-christmas-expiry/articleshow/137000234.cms",
-        "published": "Thu, 24 Dec 2026 06:49:37 +0530",
-        "source": "Economic Times Markets"
-      }
-    ],
     "PNB": [
       {
-        "title": "GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027;  check target prices",
-        "url": "https://www.livemint.com/market/stock-market-news/gail-pnb-hal-best-psu-stocks-to-buy-before-budget-in-2027-check-target-prices-11798167763681.html",
-        "published": "Fri, 25 Dec 2026 08:43:27 +0530",
-        "source": "Mint Markets"
-      }
-    ],
-    "VAML": [
-      {
-        "title": "Dividend, buyback, stock split next week: Vedanta Aluminium, Indian Oil, RVNL among 8 stocks to watch | Record dates",
-        "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-stock-split-next-week-vedanta-aluminium-indian-oil-rvnl-among-8-stocks-to-watch-record-dates-11798170094167.html",
-        "published": "Fri, 25 Dec 2026 09:22:50 +0530",
+        "title": "Stocks to buy under  ₹200: Mehul Kothari of Anand Rathi recommends three shares — PNB, Samvardhana Motherson, Sintercom",
+        "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html",
+        "published": "Sat, 26 Dec 2026 09:57:13 +0530",
         "source": "Mint Markets"
       }
     ],
@@ -734,6 +732,12 @@
     ],
     "ATGL": [
       {
+        "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+        "published": "Sat, 26 Dec 2026 09:50:11 +0530",
+        "source": "Economic Times Markets"
+      },
+      {
         "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
         "published": "Fri, 25 Dec 2026 14:13:18 +0530",
@@ -752,12 +756,6 @@
         "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
         "published": "Thu, 24 Dec 2026 17:55:00 +0530",
         "source": "Economic Times Markets"
-      },
-      {
-        "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank — experts see up to 20% gain in 2027",
-        "url": "https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html",
-        "published": "Fri, 25 Dec 2026 11:08:37 +0530",
-        "source": "Mint Markets"
       }
     ],
     "INDHOTEL": [
@@ -785,6 +783,14 @@
         "title": "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake",
         "url": "https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html",
         "published": "Fri, 25 Dec 2026 13:20:18 +0530",
+        "source": "Mint Markets"
+      }
+    ],
+    "KARURVYSYA": [
+      {
+        "title": "717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happened",
+        "url": "https://www.livemint.com/market/stock-market-news/717-rally-in-5-yrs-karur-vysya-bank-stock-in-focus-due-mobile-banking-app-services-news-heres-what-happened-11798262889483.html",
+        "published": "Sat, 26 Dec 2026 11:35:10 +0530",
         "source": "Mint Markets"
       }
     ],
@@ -898,12 +904,6 @@
         "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
         "published": "Thu, 24 Dec 2026 17:55:00 +0530",
         "source": "Economic Times Markets"
-      },
-      {
-        "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank — experts see up to 20% gain in 2027",
-        "url": "https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html",
-        "published": "Fri, 25 Dec 2026 11:08:37 +0530",
-        "source": "Mint Markets"
       }
     ],
     "KEI": [
@@ -942,14 +942,6 @@
         "source": "Mint Markets"
       }
     ],
-    "ICICIGI": [
-      {
-        "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank — experts see up to 20% gain in 2027",
-        "url": "https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html",
-        "published": "Fri, 25 Dec 2026 11:08:37 +0530",
-        "source": "Mint Markets"
-      }
-    ],
     "MOTILALOFS": [
       {
         "title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
@@ -966,11 +958,11 @@
         "source": "Mint Markets"
       }
     ],
-    "VEDL": [
+    "MOTHERSON": [
       {
-        "title": "Dividend, buyback, stock split next week: Vedanta Aluminium, Indian Oil, RVNL among 8 stocks to watch | Record dates",
-        "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-stock-split-next-week-vedanta-aluminium-indian-oil-rvnl-among-8-stocks-to-watch-record-dates-11798170094167.html",
-        "published": "Fri, 25 Dec 2026 09:22:50 +0530",
+        "title": "Stocks to buy under  ₹200: Mehul Kothari of Anand Rathi recommends three shares — PNB, Samvardhana Motherson, Sintercom",
+        "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html",
+        "published": "Sat, 26 Dec 2026 09:57:13 +0530",
         "source": "Mint Markets"
       }
     ]
@@ -2118,7 +2110,7 @@
       "entry_reference": 343.4856,
       "stop_reference": 324.1264,
       "target_1_reference": 372.5243,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {
         "pe": 20.9054,
         "forward_pe": 22.8527,
@@ -2129,7 +2121,7 @@
         "free_cashflow": 6736415232.0,
         "beta": 0.986
       },
-      "fundamentals_asof": "2026-12-25T22:27:33+05:30"
+      "fundamentals_asof": "2026-12-26T12:57:25+05:30"
     },
     {
       "symbol": "ADANIGREEN",
@@ -2184,7 +2176,7 @@
       "entry_reference": 13012.974,
       "stop_reference": 12572.8969,
       "target_1_reference": 13673.0896,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {
         "pe": 102.02,
         "forward_pe": 73.2036,
@@ -2195,7 +2187,7 @@
         "free_cashflow": -13214999552.0,
         "beta": 0.135
       },
-      "fundamentals_asof": "2026-12-25T22:27:33+05:30"
+      "fundamentals_asof": "2026-12-26T12:57:25+05:30"
     },
     {
       "symbol": "SWIGGY",
@@ -2316,7 +2308,7 @@
       "entry_reference": 411.1206,
       "stop_reference": 396.4159,
       "target_1_reference": 433.1776,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {
         "pe": 768.2076,
         "forward_pe": 130.8075,
@@ -2327,7 +2319,7 @@
         "free_cashflow": 936249984.0,
         "beta": 0.226
       },
-      "fundamentals_asof": "2026-12-25T22:27:33+05:30"
+      "fundamentals_asof": "2026-12-26T12:57:25+05:30"
     },
     {
       "symbol": "KOTAKBANK",
@@ -2481,7 +2473,7 @@
       "entry_reference": 12639.228,
       "stop_reference": 12031.6443,
       "target_1_reference": 13550.6035,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {
         "pe": 43.3507,
         "forward_pe": 45.4692,
@@ -2492,7 +2484,7 @@
         "free_cashflow": -8178662400.0,
         "beta": -0.051
       },
-      "fundamentals_asof": "2026-12-25T22:27:33+05:30"
+      "fundamentals_asof": "2026-12-26T12:57:25+05:30"
     },
     {
       "symbol": "TITAN",
@@ -2976,7 +2968,7 @@
       "entry_reference": 1353.5016,
       "stop_reference": 1302.6073,
       "target_1_reference": 1429.8432,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {
         "pe": 39.5802,
         "forward_pe": 22.4575,
@@ -2987,7 +2979,7 @@
         "free_cashflow": -6592000000.0,
         "beta": 0.195
       },
-      "fundamentals_asof": "2026-12-25T22:27:33+05:30"
+      "fundamentals_asof": "2026-12-26T12:57:25+05:30"
     },
     {
       "symbol": "TVSMOTOR",
@@ -5646,7 +5638,7 @@
       "entry_reference": 8441.85,
       "stop_reference": 8199.1721,
       "target_1_reference": 8805.8669,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {
         "pe": 38.3306,
         "forward_pe": 30.2077,
@@ -5657,7 +5649,7 @@
         "free_cashflow": 34020024320.0,
         "beta": 0.206
       },
-      "fundamentals_asof": "2026-12-25T22:27:33+05:30"
+      "fundamentals_asof": "2026-12-26T12:57:25+05:30"
     },
     {
       "symbol": "NESTLEIND",
@@ -8466,7 +8458,7 @@
       "entry_reference": 3471.93,
       "stop_reference": 3355.8388,
       "target_1_reference": 3646.0668,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -8892,7 +8884,7 @@
       "entry_reference": 795.4377,
       "stop_reference": 768.9211,
       "target_1_reference": 835.2126,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {
         "pe": 42.6247,
         "forward_pe": 31.1821,
@@ -9732,7 +9724,7 @@
       "entry_reference": 412.5234,
       "stop_reference": 394.9329,
       "target_1_reference": 438.9092,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {
         "pe": 33.225,
         "forward_pe": 21.4631,
@@ -11994,7 +11986,7 @@
       "entry_reference": 3401.4894,
       "stop_reference": 3240.382,
       "target_1_reference": 3643.1504,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {
         "pe": 68.3323,
         "forward_pe": 46.2955,
@@ -12252,7 +12244,7 @@
       "entry_reference": 424.7478,
       "stop_reference": 402.9955,
       "target_1_reference": 457.3762,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -13239,7 +13231,7 @@
       "entry_reference": 112.2741,
       "stop_reference": 106.1223,
       "target_1_reference": 121.5017,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -13569,7 +13561,7 @@
       "entry_reference": 1086.168,
       "stop_reference": 1001.7781,
       "target_1_reference": 1212.7528,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -13593,7 +13585,7 @@
       "entry_reference": 50.8916,
       "stop_reference": 47.7295,
       "target_1_reference": 55.6347,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -13923,7 +13915,7 @@
       "entry_reference": 240.48,
       "stop_reference": 224.8354,
       "target_1_reference": 263.9469,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -14592,7 +14584,7 @@
       "entry_reference": 45.8415,
       "stop_reference": 42.2886,
       "target_1_reference": 51.1709,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -16227,7 +16219,7 @@
       "entry_reference": 409.1667,
       "stop_reference": 394.224,
       "target_1_reference": 431.5808,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -16275,7 +16267,7 @@
       "entry_reference": 15230.4,
       "stop_reference": 14519.4762,
       "target_1_reference": 16296.7858,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -16992,7 +16984,7 @@
       "entry_reference": 446.391,
       "stop_reference": 408.3285,
       "target_1_reference": 503.4848,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -17136,7 +17128,7 @@
       "entry_reference": 1677.2478,
       "stop_reference": 1594.1532,
       "target_1_reference": 1801.8897,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -17313,7 +17305,7 @@
       "entry_reference": 2281.4537,
       "stop_reference": 2167.7926,
       "target_1_reference": 2451.9454,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -17499,7 +17491,7 @@
       "entry_reference": 1759.512,
       "stop_reference": 1652.6875,
       "target_1_reference": 1919.7487,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -17781,7 +17773,7 @@
       "entry_reference": 2373.1367,
       "stop_reference": 2234.323,
       "target_1_reference": 2581.3573,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -18135,7 +18127,7 @@
       "entry_reference": 729.3558,
       "stop_reference": 677.8645,
       "target_1_reference": 806.5929,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -18360,7 +18352,7 @@
       "entry_reference": 177.3139,
       "stop_reference": 169.177,
       "target_1_reference": 189.5193,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -18408,7 +18400,7 @@
       "entry_reference": 2938.5654,
       "stop_reference": 2791.4592,
       "target_1_reference": 3159.2246,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -19404,7 +19396,7 @@
       "entry_reference": 155.811,
       "stop_reference": 147.0166,
       "target_1_reference": 169.0026,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -20022,7 +20014,7 @@
       "entry_reference": 2485.6614,
       "stop_reference": 2366.5371,
       "target_1_reference": 2664.3477,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -22596,7 +22588,7 @@
       "entry_reference": 57.0138,
       "stop_reference": 54.2771,
       "target_1_reference": 61.1189,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -22893,7 +22885,7 @@
       "entry_reference": 132.3141,
       "stop_reference": 122.6891,
       "target_1_reference": 146.7515,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -23439,7 +23431,7 @@
       "entry_reference": 209.0072,
       "stop_reference": 198.4293,
       "target_1_reference": 224.874,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -23793,7 +23785,7 @@
       "entry_reference": 4.1583,
       "stop_reference": 3.775,
       "target_1_reference": 4.7333,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -23922,7 +23914,7 @@
       "entry_reference": 49.7293,
       "stop_reference": 46.8116,
       "target_1_reference": 54.1057,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -24549,7 +24541,7 @@
       "entry_reference": 2980.0483,
       "stop_reference": 2788.4054,
       "target_1_reference": 3267.5127,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -25206,7 +25198,7 @@
       "entry_reference": 1138.9734,
       "stop_reference": 1053.327,
       "target_1_reference": 1267.4429,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -25302,7 +25294,7 @@
       "entry_reference": 816.8304,
       "stop_reference": 779.0274,
       "target_1_reference": 873.5349,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -25455,7 +25447,7 @@
       "entry_reference": 626.25,
       "stop_reference": 606.3227,
       "target_1_reference": 656.141,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -25479,7 +25471,7 @@
       "entry_reference": 6.1022,
       "stop_reference": 5.7483,
       "target_1_reference": 6.633,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -25992,7 +25984,7 @@
       "entry_reference": 606.21,
       "stop_reference": 556.7435,
       "target_1_reference": 680.4097,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -27951,7 +27943,7 @@
       "entry_reference": 441.0303,
       "stop_reference": 401.9663,
       "target_1_reference": 499.6262,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -28200,7 +28192,7 @@
       "entry_reference": 139.7189,
       "stop_reference": 128.9968,
       "target_1_reference": 155.802,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -28971,7 +28963,7 @@
       "entry_reference": 248.0952,
       "stop_reference": 232.8269,
       "target_1_reference": 270.9977,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -29019,7 +29011,7 @@
       "entry_reference": 544.8375,
       "stop_reference": 520.8255,
       "target_1_reference": 580.8555,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -29259,7 +29251,7 @@
       "entry_reference": 1347.69,
       "stop_reference": 1288.1718,
       "target_1_reference": 1436.9673,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -29403,7 +29395,7 @@
       "entry_reference": 355.6098,
       "stop_reference": 336.8895,
       "target_1_reference": 383.6903,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {
         "pe": 28.3007,
         "forward_pe": 20.9754,
@@ -29916,7 +29908,7 @@
       "entry_reference": 205.1395,
       "stop_reference": 191.9811,
       "target_1_reference": 224.8769,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -30333,7 +30325,7 @@
       "entry_reference": 414.7278,
       "stop_reference": 399.6213,
       "target_1_reference": 437.3876,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -30525,7 +30517,7 @@
       "entry_reference": 72.7352,
       "stop_reference": 68.1971,
       "target_1_reference": 79.5422,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -31911,7 +31903,7 @@
       "entry_reference": 720.3879,
       "stop_reference": 673.2924,
       "target_1_reference": 791.0311,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -32016,7 +32008,7 @@
       "entry_reference": 44.4888,
       "stop_reference": 41.3437,
       "target_1_reference": 49.2065,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -32064,7 +32056,7 @@
       "entry_reference": 327.6039,
       "stop_reference": 309.3428,
       "target_1_reference": 354.9955,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {
         "pe": 17.8557,
         "forward_pe": null,
@@ -32313,7 +32305,7 @@
       "entry_reference": 2706.1014,
       "stop_reference": 2588.1461,
       "target_1_reference": 2883.0342,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -32994,7 +32986,7 @@
       "entry_reference": 410.1186,
       "stop_reference": 388.5149,
       "target_1_reference": 442.5241,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -33675,7 +33667,7 @@
       "entry_reference": 126.1518,
       "stop_reference": 119.2615,
       "target_1_reference": 136.4873,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -34515,7 +34507,7 @@
       "entry_reference": 680.7087,
       "stop_reference": 626.4116,
       "target_1_reference": 762.1542,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {
         "pe": 31.8467,
         "forward_pe": null,
@@ -34596,7 +34588,7 @@
       "entry_reference": 137.0636,
       "stop_reference": 127.8554,
       "target_1_reference": 150.8758,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -34893,7 +34885,7 @@
       "entry_reference": 263.526,
       "stop_reference": 248.3125,
       "target_1_reference": 286.3462,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -35013,7 +35005,7 @@
       "entry_reference": 1008.012,
       "stop_reference": 958.5076,
       "target_1_reference": 1082.2687,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -35037,7 +35029,7 @@
       "entry_reference": 138.5766,
       "stop_reference": 130.5864,
       "target_1_reference": 150.5619,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -35166,7 +35158,7 @@
       "entry_reference": 1101.0978,
       "stop_reference": 1044.1147,
       "target_1_reference": 1186.5725,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -35190,7 +35182,7 @@
       "entry_reference": 1497.0882,
       "stop_reference": 1412.4156,
       "target_1_reference": 1624.0971,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -35550,7 +35542,7 @@
       "entry_reference": 11572.098,
       "stop_reference": 10902.4098,
       "target_1_reference": 12576.6303,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -36801,7 +36793,7 @@
       "entry_reference": 2024.04,
       "stop_reference": 1894.2424,
       "target_1_reference": 2218.7364,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -37914,7 +37906,7 @@
       "entry_reference": 40.08,
       "stop_reference": 37.4885,
       "target_1_reference": 43.9672,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -39018,7 +39010,7 @@
       "entry_reference": 241.1814,
       "stop_reference": 228.9796,
       "target_1_reference": 259.484,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -39627,7 +39619,7 @@
       "entry_reference": 112.224,
       "stop_reference": 105.2084,
       "target_1_reference": 122.7474,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -40371,7 +40363,7 @@
       "entry_reference": 384.768,
       "stop_reference": 358.6277,
       "target_1_reference": 423.9785,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -41172,7 +41164,7 @@
       "entry_reference": 1.3327,
       "stop_reference": 1.2337,
       "target_1_reference": 1.4811,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -42564,7 +42556,7 @@
       "entry_reference": 219.7386,
       "stop_reference": 205.1228,
       "target_1_reference": 241.6623,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -42660,7 +42652,7 @@
       "entry_reference": 230.3598,
       "stop_reference": 212.8142,
       "target_1_reference": 256.6781,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -42708,7 +42700,7 @@
       "entry_reference": 201.412,
       "stop_reference": 187.6449,
       "target_1_reference": 222.0626,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -42972,7 +42964,7 @@
       "entry_reference": 312.0228,
       "stop_reference": 298.4542,
       "target_1_reference": 332.3756,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -43140,7 +43132,7 @@
       "entry_reference": 94.188,
       "stop_reference": 89.7395,
       "target_1_reference": 100.8608,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -43404,7 +43396,7 @@
       "entry_reference": 81.162,
       "stop_reference": 74.2935,
       "target_1_reference": 91.4647,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -43572,7 +43564,7 @@
       "entry_reference": 5042.565,
       "stop_reference": 4878.6732,
       "target_1_reference": 5288.4027,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -44292,7 +44284,7 @@
       "entry_reference": 778.4037,
       "stop_reference": 743.7698,
       "target_1_reference": 830.3544,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -44508,7 +44500,7 @@
       "entry_reference": 76.653,
       "stop_reference": 69.3127,
       "target_1_reference": 87.6635,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -44676,7 +44668,7 @@
       "entry_reference": 79.639,
       "stop_reference": 75.8324,
       "target_1_reference": 85.3488,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -45612,7 +45604,7 @@
       "entry_reference": 941.88,
       "stop_reference": 896.0634,
       "target_1_reference": 1010.6049,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -45732,7 +45724,7 @@
       "entry_reference": 21.032,
       "stop_reference": 19.4934,
       "target_1_reference": 23.3399,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -45876,7 +45868,7 @@
       "entry_reference": 56.0118,
       "stop_reference": 52.5789,
       "target_1_reference": 61.1612,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -46212,7 +46204,7 @@
       "entry_reference": 1.7535,
       "stop_reference": 1.6541,
       "target_1_reference": 1.9027,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -46500,7 +46492,7 @@
       "entry_reference": 532.0119,
       "stop_reference": 486.7666,
       "target_1_reference": 599.8799,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -46596,7 +46588,7 @@
       "entry_reference": 5.7114,
       "stop_reference": 5.1456,
       "target_1_reference": 6.56,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -46740,7 +46732,7 @@
       "entry_reference": 63.126,
       "stop_reference": 59.1902,
       "target_1_reference": 69.0297,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -46836,7 +46828,7 @@
       "entry_reference": 288.0249,
       "stop_reference": 276.3968,
       "target_1_reference": 305.4671,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -47580,7 +47572,7 @@
       "entry_reference": 552.9036,
       "stop_reference": 502.3291,
       "target_1_reference": 628.7654,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -48429,7 +48421,7 @@
       "entry_reference": 0.9018,
       "stop_reference": 0.833,
       "target_1_reference": 1.005,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -48477,7 +48469,7 @@
       "entry_reference": 250.5,
       "stop_reference": 234.5186,
       "target_1_reference": 274.4722,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -49278,7 +49270,7 @@
       "entry_reference": 290.5299,
       "stop_reference": 274.8307,
       "target_1_reference": 314.0788,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -49446,7 +49438,7 @@
       "entry_reference": 342.684,
       "stop_reference": 315.1783,
       "target_1_reference": 383.9426,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -49662,7 +49654,7 @@
       "entry_reference": 49.098,
       "stop_reference": 44.9179,
       "target_1_reference": 55.3681,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -49950,7 +49942,7 @@
       "entry_reference": 626.1498,
       "stop_reference": 591.3759,
       "target_1_reference": 678.3107,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -50430,7 +50422,7 @@
       "entry_reference": 797.8425,
       "stop_reference": 757.3258,
       "target_1_reference": 858.6175,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -50454,7 +50446,7 @@
       "entry_reference": 68.5168,
       "stop_reference": 62.8231,
       "target_1_reference": 77.0572,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -50694,7 +50686,7 @@
       "entry_reference": 1.2224,
       "stop_reference": 1.115,
       "target_1_reference": 1.3835,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -50742,7 +50734,7 @@
       "entry_reference": 14.9198,
       "stop_reference": 13.9171,
       "target_1_reference": 16.4238,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -51366,7 +51358,7 @@
       "entry_reference": 187.2738,
       "stop_reference": 174.789,
       "target_1_reference": 206.001,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -52350,7 +52342,7 @@
       "entry_reference": 84.6189,
       "stop_reference": 79.5199,
       "target_1_reference": 92.2673,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -52470,7 +52462,7 @@
       "entry_reference": 0.8317,
       "stop_reference": 0.7891,
       "target_1_reference": 0.8955,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -52542,7 +52534,7 @@
       "entry_reference": 10.511,
       "stop_reference": 9.5069,
       "target_1_reference": 12.0172,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -53094,7 +53086,7 @@
       "entry_reference": 975.948,
       "stop_reference": 927.7909,
       "target_1_reference": 1048.1837,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -53286,7 +53278,7 @@
       "entry_reference": 69.3284,
       "stop_reference": 64.203,
       "target_1_reference": 77.0164,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -53718,7 +53710,7 @@
       "entry_reference": 51.593,
       "stop_reference": 47.6522,
       "target_1_reference": 57.5042,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -54270,7 +54262,7 @@
       "entry_reference": 217.3338,
       "stop_reference": 203.1319,
       "target_1_reference": 238.6366,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -54726,7 +54718,7 @@
       "entry_reference": 135.8512,
       "stop_reference": 125.3458,
       "target_1_reference": 151.6092,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -55446,7 +55438,7 @@
       "entry_reference": 71.142,
       "stop_reference": 66.4085,
       "target_1_reference": 78.2422,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -55518,7 +55510,7 @@
       "entry_reference": 70.12,
       "stop_reference": 63.4954,
       "target_1_reference": 80.0568,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -55566,7 +55558,7 @@
       "entry_reference": 150.3,
       "stop_reference": 141.6337,
       "target_1_reference": 163.2994,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -56262,7 +56254,7 @@
       "entry_reference": 74.6791,
       "stop_reference": 72.6844,
       "target_1_reference": 77.671,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -56526,7 +56518,7 @@
       "entry_reference": 114.1178,
       "stop_reference": 104.9779,
       "target_1_reference": 127.8275,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -56838,7 +56830,7 @@
       "entry_reference": 21.7935,
       "stop_reference": 19.9972,
       "target_1_reference": 24.488,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -57174,7 +57166,7 @@
       "entry_reference": 7.1142,
       "stop_reference": 6.5117,
       "target_1_reference": 8.018,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -59046,7 +59038,7 @@
       "entry_reference": 1.9739,
       "stop_reference": 1.7622,
       "target_1_reference": 2.2916,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -60606,7 +60598,7 @@
       "entry_reference": 12.8256,
       "stop_reference": 11.8464,
       "target_1_reference": 14.2944,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -61350,7 +61342,7 @@
       "entry_reference": 22.4949,
       "stop_reference": 20.8281,
       "target_1_reference": 24.9951,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -64119,7 +64111,7 @@
       "entry_reference": 119.3683,
       "stop_reference": 108.6987,
       "target_1_reference": 135.3726,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -64239,7 +64231,7 @@
       "entry_reference": 398.7459,
       "stop_reference": 376.35,
       "target_1_reference": 432.3398,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -64671,7 +64663,7 @@
       "entry_reference": 2.0741,
       "stop_reference": 1.9376,
       "target_1_reference": 2.279,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -66303,7 +66295,7 @@
       "entry_reference": 15.01,
       "stop_reference": 13.8137,
       "target_1_reference": 16.8043,
-      "last_checked_at_ist": "2026-12-25T22:27:33+05:30",
+      "last_checked_at_ist": "2026-12-26T12:57:25+05:30",
       "fundamentals": {},
       "fundamentals_asof": null
     },
@@ -67174,75 +67166,7 @@
   ],
   "intraday_timeline": [
     {
-      "snapshot_at_ist": "2026-12-25T13:16:40+05:30",
-      "fresh_green": 57,
-      "fresh_red": 63,
-      "uptrend_count": 35,
-      "indices": {
-        "^NSEI": 25280.4004,
-        "^GSPC": 7430.9302,
-        "BZ=F": 90.8,
-        "GC=F": 3646.7,
-        "INR=X": 92.93
-      }
-    },
-    {
-      "snapshot_at_ist": "2026-12-25T16:48:39+05:30",
-      "fresh_green": 43,
-      "fresh_red": 77,
-      "uptrend_count": 28,
-      "indices": {
-        "^NSEI": 25280.4004,
-        "^GSPC": 7430.9302,
-        "BZ=F": 90.8,
-        "GC=F": 3646.7,
-        "SI=F": 42.424,
-        "INR=X": 92.93
-      }
-    },
-    {
-      "snapshot_at_ist": "2026-12-25T17:14:05+05:30",
-      "fresh_green": 43,
-      "fresh_red": 77,
-      "uptrend_count": 26,
-      "indices": {
-        "^NSEI": 25280.4004,
-        "^GSPC": 7430.9302,
-        "BZ=F": 90.8,
-        "GC=F": 3646.7,
-        "SI=F": 42.424,
-        "INR=X": 92.93
-      }
-    },
-    {
-      "snapshot_at_ist": "2026-12-25T20:28:55+05:30",
-      "fresh_green": 17,
-      "fresh_red": 20,
-      "uptrend_count": 12,
-      "indices": {
-        "^NSEI": 25280.4004,
-        "^GSPC": 7430.9302,
-        "BZ=F": 90.8,
-        "GC=F": 3646.7,
-        "SI=F": 42.424
-      }
-    },
-    {
-      "snapshot_at_ist": "2026-12-25T21:25:47+05:30",
-      "fresh_green": 42,
-      "fresh_red": 81,
-      "uptrend_count": 29,
-      "indices": {
-        "^NSEI": 25280.4004,
-        "^GSPC": 7430.9302,
-        "BZ=F": 90.8,
-        "GC=F": 3646.7,
-        "SI=F": 42.424,
-        "INR=X": 92.93
-      }
-    },
-    {
-      "snapshot_at_ist": "2026-12-25T22:27:33+05:30",
+      "snapshot_at_ist": "2026-12-26T12:57:25+05:30",
       "fresh_green": 48,
       "fresh_red": 71,
       "uptrend_count": 31,
@@ -67254,35 +67178,21 @@
         "SI=F": 42.424,
         "INR=X": 92.93
       }
-    },
-    {
-      "snapshot_at_ist": "2026-12-25T23:05:52+05:30",
-      "fresh_green": 47,
-      "fresh_red": 71,
-      "uptrend_count": 22,
-      "indices": {
-        "^NSEI": 25280.4004,
-        "^GSPC": 7430.9302,
-        "BZ=F": 90.8,
-        "GC=F": 3646.7,
-        "SI=F": 42.424,
-        "INR=X": 92.93
-      }
     }
   ],
   "day_review": {
-    "first_observation_ist": "2026-12-25T13:16:40+05:30",
-    "last_observation_ist": "2026-12-25T23:05:52+05:30",
+    "first_observation_ist": "2026-12-26T12:57:25+05:30",
+    "last_observation_ist": "2026-12-26T12:57:25+05:30",
     "nifty_change_since_first_snapshot_pct": 0.0,
     "first_snapshot_breadth": {
-      "green": 57,
-      "red": 63
-    },
-    "last_snapshot_breadth": {
-      "green": 47,
+      "green": 48,
       "red": 71
     },
-    "interpretation": "Conditional defensive bias: more fresh stocks falling than rising. Watch for volatility next session.",
+    "last_snapshot_breadth": {
+      "green": 48,
+      "red": 71
+    },
+    "interpretation": "Mixed breadth: look for confirmation rather than a directional bet.",
     "warning": "Breadth totals reflect rotating stock batches; changes across batches are NOT an apples-to-apples measure of NSE market breadth."
   }
 }
